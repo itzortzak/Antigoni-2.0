@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Antigoni 2.0, please cite this software."
+title: "Antigoni 2.0"
+type: software
+authors:
+  - family-names: Tzortzakakis
+    given-names: Ioannis K.
+    orcid: "https://orcid.org/0009-0002-6179-1582"
+version: 1.0.0
+date-released: 2026-12-25
+repository-code: "https://github.com/itzortzak/Antigoni-2.0"
+url: "https://itzortzak.github.io/Antigoni-2.0/"
+commit: "ba17c42c9b12fb1600cf568b3280f793275ab9c4"
+keywords:
+  - Antigone
+  - Sophocles
+  - educational games
+  - classical Greek
+  - formative assessment
