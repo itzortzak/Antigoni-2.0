@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172e39">
+  <title>Αντιγόνη 2.0 · Alpha</title>
+  <link rel="stylesheet" href="./assets/app.css">
+</head>
+<body>
+  <a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+  <header class="topbar">
+    <div class="top-inner">
+      <button class="brand" data-action="home" aria-label="Αντιγόνη 2.0 — Αρχική"><span class="brand-mark" aria-hidden="true">Α</span><span>ΑΝΤΙΓΟΝΗ<span class="brand-version"> 2.0</span><small>ΣΟΦΟΚΛΗΣ · Β΄ ΛΥΚΕΙΟΥ</small></span></button>
+      <div class="header-actions"><span class="version-label">Alpha 0.5.0</span><button class="icon-btn" data-action="fullscreen" title="Πλήρης οθόνη" aria-label="Πλήρης οθόνη">⛶</button><button class="icon-btn" data-action="about" aria-label="Οδηγίες και ρυθμίσεις" title="Οδηγίες και ρυθμίσεις">?</button></div>
+    </div>
+  </header>
+  <main id="main" class="main" tabindex="-1"><div class="loading"><div class="loader"></div><h1>Προετοιμασία της ορχήστρας…</h1><p>Φόρτωση της τράπεζας ερωτήσεων.</p></div></main>
+  <footer class="footer"><div><strong>Αντιγόνη 2.0</strong><span> · Εκπαιδευτικό παιχνίδι</span></div><div>Β΄ Γενικού Λυκείου · Διαμορφωτική αξιολόγηση</div></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="modal" aria-labelledby="modal-title"><div id="modal-body"></div></dialog>
+  <script type="module" src="./src/app.mjs"></script>
+</body>
+</html>
