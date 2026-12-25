@@ -4,3 +4,5 @@ __pycache__/
 .DS_Store
 docs/test-artifacts/
 docs/*.log
+
+Antigoni_2.0_Beta.html

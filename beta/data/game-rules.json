@@ -1,0 +1,304 @@
+{
+  "design_version": "0.4.0",
+  "language": "el",
+  "project": "Antigoni 2.0",
+  "status": "design_for_review",
+  "bank": {
+    "filename": "Antigoni_2.0_Stadio_3_500_Questions.json",
+    "schema_version": "1.1.0",
+    "expected_count": 500,
+    "correct_index_base": 0,
+    "sha256": "db5043b36c72c2ae4d971c0364bba5b747dfbc3a9ad6cefa769850599445a41f",
+    "status": "stage_3_editorially_reviewed_pending_teacher_and_pilot",
+    "learner_release_gate": "teacher_approval_and_pilot_release_decision",
+    "require_explicit_provisional_pilot": true
+  },
+  "mode": {
+    "practice": {
+      "label": "Μελέτη",
+      "length_options": [
+        5,
+        10,
+        15,
+        20
+      ],
+      "default_length": 10,
+      "difficulty": "any_or_selected",
+      "min_length": 1,
+      "score_points": false,
+      "feedback": "immediate",
+      "prioritize_missed": true,
+      "allow_repeat_in_new_session": true,
+      "timer": false
+    },
+    "challenge": {
+      "label": "Αγώνας γνώσεων",
+      "length_options": [
+        6,
+        9,
+        12
+      ],
+      "default_length": 12,
+      "difficulty_templates": {
+        "6": [
+          "easy",
+          "easy",
+          "medium",
+          "medium",
+          "hard",
+          "hard"
+        ],
+        "9": [
+          "easy",
+          "easy",
+          "easy",
+          "medium",
+          "medium",
+          "medium",
+          "medium",
+          "hard",
+          "hard"
+        ],
+        "12": [
+          "easy",
+          "easy",
+          "easy",
+          "easy",
+          "medium",
+          "medium",
+          "medium",
+          "medium",
+          "medium",
+          "hard",
+          "hard",
+          "hard"
+        ]
+      },
+      "whole_bank_12_slot_template": [
+        {
+          "difficulty": "easy",
+          "teaching_mode": "INTRO"
+        },
+        {
+          "difficulty": "easy",
+          "teaching_mode": "P"
+        },
+        {
+          "difficulty": "easy",
+          "teaching_mode": "TA"
+        },
+        {
+          "difficulty": "easy",
+          "teaching_mode": "TS"
+        },
+        {
+          "difficulty": "medium",
+          "teaching_mode": "INTRO"
+        },
+        {
+          "difficulty": "medium",
+          "teaching_mode": "P"
+        },
+        {
+          "difficulty": "medium",
+          "teaching_mode": "TA"
+        },
+        {
+          "difficulty": "medium",
+          "teaching_mode": "P"
+        },
+        {
+          "difficulty": "medium",
+          "teaching_mode": "TS"
+        },
+        {
+          "difficulty": "hard",
+          "teaching_mode": "P"
+        },
+        {
+          "difficulty": "hard",
+          "teaching_mode": "TA"
+        },
+        {
+          "difficulty": "hard",
+          "teaching_mode": "GENERAL"
+        }
+      ],
+      "continue_on_wrong": true,
+      "aids": {
+        "chorus": 1,
+        "swap": 1
+      },
+      "timer_options_seconds": [
+        0,
+        30,
+        45,
+        60,
+        90
+      ],
+      "default_timer_seconds": 0,
+      "feedback": "immediate",
+      "mixed_difficulty_requires_confirmation": true,
+      "no_aid_combination_same_slot": true,
+      "swap_timer_restarts_if_enabled": true
+    },
+    "classroom": {
+      "label": "Ομάδες στην ορχήστρα",
+      "team_count_options": [
+        2,
+        3,
+        4
+      ],
+      "default_teams": 2,
+      "questions_per_team_options": [
+        4,
+        6,
+        8
+      ],
+      "default_questions_per_team": 6,
+      "difficulty_templates": {
+        "4": [
+          "easy",
+          "easy",
+          "medium",
+          "hard"
+        ],
+        "6": [
+          "easy",
+          "easy",
+          "medium",
+          "medium",
+          "hard",
+          "hard"
+        ],
+        "8": [
+          "easy",
+          "easy",
+          "easy",
+          "medium",
+          "medium",
+          "medium",
+          "hard",
+          "hard"
+        ]
+      },
+      "schedule": "round_robin",
+      "equal_difficulty_by_round": true,
+      "teacher_controls_reveal": true,
+      "aids_per_team": {
+        "chorus": 1,
+        "swap": 0
+      },
+      "timer_options_seconds": [
+        0,
+        30,
+        45,
+        60,
+        90
+      ],
+      "default_timer_seconds": 0,
+      "equal_distribution_mandatory": true,
+      "mixed_plan_requires_confirmation": true,
+      "no_speed_tiebreaker": true
+    }
+  },
+  "scoring": {
+    "base_points": {
+      "easy": 100,
+      "medium": 150,
+      "hard": 200
+    },
+    "chorus_multiplier": 0.6,
+    "wrong_points": 0,
+    "pass_points": 0,
+    "timeout_points": 0,
+    "speed_bonus": 0,
+    "rounding": "integer_exact",
+    "practice_points": 0,
+    "swap_multiplier": 1.0,
+    "swap_counted_as_answer": false,
+    "show_raw_accuracy": true,
+    "show_unassisted_accuracy": true,
+    "unassisted_denominator": "completed_slots_without_chorus_including_pass_and_timeout",
+    "if_no_unassisted": "not_available",
+    "team_tie": "shared_place",
+    "never_negative": true,
+    "raw_accuracy_denominator": "all_completed_slots_including_pass_and_timeout"
+  },
+  "selection": {
+    "group_key": "session_exclusion_group_or_id",
+    "unique_across_session": true,
+    "strict_scope_filters": [
+      "unit_id",
+      "primary_category",
+      "teaching_mode",
+      "difficulty"
+    ],
+    "strict_template_first": true,
+    "algorithm": "maximum_bipartite_matching_slots_to_unique_groups",
+    "candidate_order_priority": [
+      "missed_in_practice",
+      "unseen_or_not_recent",
+      "randomized_with_saved_seed"
+    ],
+    "recent_sessions_soft": 2,
+    "shuffled_options": true,
+    "preserve_original_option_index": true,
+    "shuffle_no_position_quota": true,
+    "swap_same_slot_difficulty_and_mode_if_specified": true,
+    "swap_blocks_outgoing_id_and_group": true,
+    "no_group_relaxation": true,
+    "if_unsatisfiable": "offer_shorter_or_mixed_plan_with_explicit_acceptance_never_expand_filters",
+    "mixed_mode": "keep_original_filters_and_global_exclusion_groups",
+    "null_group_is_unique_id": true,
+    "mixed_distribution_tie_break": "prefer_more_easy_then_medium_for_equal_distance",
+    "mixed_offer_requires_confirmation": true,
+    "group_key_namespace": "group: or id:",
+    "min_challenge_length": 6,
+    "whole_bank_template_filters_required": "none"
+  },
+  "progress": {
+    "storage": "localStorage",
+    "persist_active_session": true,
+    "data_version": 1,
+    "export": "optional_anonymous_csv",
+    "no_names_required": true,
+    "no_network_tracking": true,
+    "no_accounts": true,
+    "question_id_keyed": true,
+    "separate_practice_challenge_classroom_stats": true,
+    "review_after_session": true,
+    "teacher_can_reset": true,
+    "active_session_bank_hash_guard": true,
+    "storage_unavailable": "memory_with_notice"
+  },
+  "accessibility": {
+    "target": "WCAG 2.2 AA design target (not audited)",
+    "timer_off_default": true,
+    "keyboard": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "Enter",
+      "Escape"
+    ],
+    "no_color_only": true,
+    "reduced_motion": true,
+    "sound_default": false,
+    "high_contrast": true,
+    "touch_minimum_css_px": 44,
+    "greek_polytonic": true
+  },
+  "release": {
+    "stack": "Static HTML/CSS/JavaScript ES modules",
+    "hosting_candidate": "GitHub Pages",
+    "backend": false,
+    "offline": "phase_2_after_service_worker_and_cache_tests",
+    "local_teacher_mode": true,
+    "remote_multiplayer": false,
+    "github_repo": "https://github.com/itzortzak/Antigoni-2.0",
+    "git_write_in_stage4": false,
+    "public_distribution_requires_approval": true
+  }
+}
