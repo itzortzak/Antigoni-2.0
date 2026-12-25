@@ -164,9 +164,52 @@ export function useSwap(s,pool,byId,now=Date.now()){
 }
 export function summarize(s,byId,rules,team=null){
   const slots=s.slots.filter(x=>team===null||(x.slot.team??0)===team);
-  const done=slots.filter(x=>x.result),correct=done.filter(x=>x.result.outcome==='correct').length,unassisted=done.filter(x=>!x.chorus);
+  // In classroom mode a locked response must not change visible scores before reveal.
+  const done=slots.filter(x=>x.result&&!(s.mode==='classroom'&&s.phase==='locked'&&x===currentSlot(s))),correct=done.filter(x=>x.result.outcome==='correct').length,unassisted=done.filter(x=>!x.chorus);
   return {total:slots.length,done:done.length,correct,wrong:done.filter(x=>x.result.outcome==='wrong').length,pass:done.filter(x=>x.result.outcome==='pass').length,timeout:done.filter(x=>x.result.outcome==='timeout').length,
     points:done.reduce((sum,x)=>sum+x.result.points,0),max:s.mode==='practice'?0:slots.reduce((sum,x)=>sum+rules.scoring.base_points[byId.get(x.id).difficulty],0),
     accuracy:done.length?Math.round(correct/done.length*100):null,
     unassisted:unassisted.length?Math.round(unassisted.filter(x=>x.result.outcome==='correct').length/unassisted.length*100):null};
+}
+
+
+// Release: safely reject corrupt or mismatched saved sessions, including legacy saves.
+export function validSavedSession(s,bankHash,byId,rules,expected){
+  if(!s||s.version!==1||s.bankHash!==bankHash||typeof s.id!=='string'||!/^A-[a-z0-9]+-[a-z0-9]+$/.test(s.id)||!['practice','challenge','classroom'].includes(s.mode)||!['presenting','locked','feedback','complete'].includes(s.phase)||!Array.isArray(s.slots)||!s.slots.length||s.slots.length>32||!Number.isInteger(s.cursor)||s.cursor<0||s.cursor>=s.slots.length||!Array.isArray(s.aids)||!Array.isArray(s.retired)||!Number.isInteger(s.seed)||s.seed<0||!Number.isFinite(s.started))return false;
+  if(expected==='active'&&s.phase==='complete'||expected==='last'&&s.phase!=='complete'||s.phase==='locked'&&s.mode!=='classroom')return false;
+  if(![0,30,45,60,90].includes(s.timer)||(s.mode==='practice'&&s.timer!==0)||!s.filters||typeof s.filters!=='object'||Array.isArray(s.filters)||Object.values(s.filters).some(v=>!Array.isArray(v)||v.some(x=>typeof x!=='string')))return false;
+  const teams=s.aids.length;if(s.mode==='classroom'?(teams<2||teams>4||s.slots.length%teams!==0):teams!==1)return false;
+  if(s.aids.some(a=>!a||![0,1].includes(a.chorus)||![0,1].includes(a.swap)))return false;
+  if(s.paused!==null&&(!Number.isFinite(s.paused)||s.paused<0||s.mode!=='classroom'||!s.timer||s.phase!=='presenting'))return false;
+  if(s.phase==='presenting'&&s.timer&&s.paused===null?!Number.isFinite(s.deadline):s.deadline!==null)return false;
+  const groups=new Set();
+  for(let i=0;i<s.slots.length;i++){
+    const x=s.slots[i],q=x&&byId.get(x.id);if(!q||!x.slot||typeof x.slot!=='object'||Array.isArray(x.slot)||x.group!==key(q)||groups.has(x.group)||!Array.isArray(x.order)||x.order.length!==4||new Set(x.order).size!==4||x.order.some(n=>![0,1,2,3].includes(n))||!Array.isArray(x.removed)||x.removed.some(n=>![0,1,2,3].includes(n)||n===q.correct_index)||new Set(x.removed).size!==x.removed.length||typeof x.chorus!=='boolean'||typeof x.swapped!=='boolean'||x.removed.length!==(x.chorus?2:0)||x.chorus&&x.swapped)return false;
+    if(s.mode==='classroom'&&(x.slot.team!==i%teams||x.slot.round!==Math.floor(i/teams)))return false;
+    if(!slotMatches(q,x.slot))return false;
+    const shouldHaveResult=i<s.cursor||i===s.cursor&&s.phase!=='presenting';
+    if(shouldHaveResult!==Boolean(x.result))return false;
+    if(x.result){const r=x.result,choice=['correct','wrong'].includes(r.outcome);if(!['correct','wrong','pass','timeout'].includes(r.outcome)||!Number.isFinite(r.at)||r.points!==(s.mode==='practice'?0:points(rules,q.difficulty,r.outcome,x.chorus)))return false;
+      if(choice?(![0,1,2,3].includes(r.selected)||x.removed.includes(r.selected)||(r.outcome==='correct')!==(r.selected===q.correct_index)):r.selected!==null)return false;
+    }
+    groups.add(x.group);
+  }
+  if(s.selected!==null&&(![0,1,2,3].includes(s.selected)||currentSlot(s).removed.includes(s.selected)))return false;
+  if(s.phase==='complete'&&(s.cursor!==s.slots.length-1||!Number.isFinite(s.ended)))return false;
+  return true;
+}
+export function normalizeSavedState(raw,bankHash,byId,rules){
+  const fresh={schema:1,history:{recent:[],missed:[],stats:{}},active:null,last:null};
+  if(!raw||raw.schema!==1||!raw.history||typeof raw.history!=='object')return fresh;
+  const h=raw.history;const ids=xs=>Array.isArray(xs)?[...new Set(xs.filter(id=>typeof id==='string'&&byId.has(id)))]:[];
+  fresh.history.missed=ids(h.missed);fresh.history.recent=Array.isArray(h.recent)?h.recent.slice(0,2).map(ids):[];
+  for(const mode of ['practice','challenge','classroom']){const x=h.stats?.[mode];if(x&&Number.isSafeInteger(x.correct)&&Number.isSafeInteger(x.attempted)&&x.correct>=0&&x.attempted>=x.correct)fresh.history.stats[mode]={correct:x.correct,attempted:x.attempted};}
+  if(validSavedSession(raw.active,bankHash,byId,rules,'active'))fresh.active=raw.active;
+  if(validSavedSession(raw.last,bankHash,byId,rules,'last'))fresh.last=raw.last;
+  return fresh;
+}
+/** UTF-8 CSV with BOM and spreadsheet formula-injection protection. */
+export function csvText(rows){
+  const safe=v=>{let t=String(v??'');if(/^\s*[=+\-@]|^[\t\r\n]/.test(t))t="'"+t;return '"'+t.replaceAll('"','""')+'"'};
+  return '\ufeff'+rows.map(row=>row.map(safe).join(',')).join('\r\n');
 }

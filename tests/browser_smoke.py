@@ -2,7 +2,7 @@ from playwright.sync_api import sync_playwright
 from pathlib import Path
 import json, os
 root=Path(__file__).resolve().parents[1]
-html=Path(os.environ.get('PORTABLE_FILE',str(root/'Antigoni_2.0_Alpha.html'))).resolve().as_uri()
+html=Path(os.environ.get('PORTABLE_FILE',str(root/'Antigoni_2.0_v1.0.0.html'))).resolve().as_uri()
 screens=root/'docs'/'test-artifacts'; screens.mkdir(parents=True,exist_ok=True); errors=[]
 with sync_playwright() as p:
     browser=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH','/usr/bin/chromium'),headless=True,args=['--no-sandbox'])
@@ -100,6 +100,34 @@ with sync_playwright() as p:
     tp.locator('[data-action="next"]').click()
     assert 'Ομάδα Β' in tp.locator('.quiz-head').inner_text()
     print('Browser timer/pause: PASS')
+    # Beta: display preferences, anonymous survey and hidden classroom score.
+    bp=browser.new_page(viewport={'width':320,'height':720},accept_downloads=True)
+    bp.on('pageerror',lambda e: errors.append(str(e)));bp.goto(html);bp.locator('[data-mode="practice"]').wait_for()
+    bp.locator('[data-action="about"]').click()
+    bp.locator('#large-text').check();bp.locator('#high-contrast').check()
+    assert bp.locator('html').evaluate("el=>el.classList.contains('large-text')&&el.classList.contains('high-contrast')")
+    bp.locator('[data-action="modal-cancel"]').click();bp.reload();bp.locator('[data-mode="practice"]').wait_for()
+    assert bp.locator('html').evaluate("el=>el.classList.contains('large-text')&&el.classList.contains('high-contrast')")
+    assert bp.evaluate('document.documentElement.scrollWidth <= window.innerWidth+1')
+    bp.locator('[data-action="survey"]').click()
+    bp.locator('#survey-role').select_option('student');bp.locator('#survey-mode').select_option('practice')
+    for key in ['navigation','readability','feedback','controls','reuse']:
+        bp.locator(f'input[name="{key}"][value="4"]').check()
+    with bp.expect_download() as dl: bp.locator('#pilot-survey button[type="submit"]').click()
+    import csv
+    with open(dl.value.path(),encoding='utf-8-sig',newline='') as f: rows=list(csv.reader(f))
+    assert rows[1]==['1.0.0','student','practice','4','4','4','4','4','none']
+    bp.locator('[data-action="survey-back"]').click();bp.locator('[data-mode="classroom"]').click()
+    bp.locator('#pilot').check();bp.locator('#preview').click();bp.locator('[data-action="begin"]').click()
+    # Read expected answer from bank for synthetic regression only, not a classroom response.
+    state=bp.evaluate("JSON.parse(localStorage.getItem('antigoni2:release:v1'))")
+    qid=state['active']['slots'][0]['id']; q=next(q for q in json.loads((root/'data/questions.json').read_text())['questions'] if q['id']==qid)
+    bp.locator(f'.option[data-index="{q["correct_index"]}"]').click();bp.locator('[data-action="lock"]').click()
+    assert bp.locator('.team-row.active span').inner_text()=='0 π.'
+    bp.locator('[data-action="reveal"]').click();assert bp.locator('.team-row.active span').inner_text()!='0 π.'
+    assert bp.locator('.question-id').inner_text().endswith(qid)
+    assert bp.evaluate('document.documentElement.scrollWidth <= window.innerWidth+1')
+    print('Beta display, survey and score reveal: PASS')
     assert not errors, errors
     print('Browser smoke: PASS — 3 modes, challenge help + swap, reload, CSV export, filtered scope, desktop and mobile, no JS exceptions.')
     browser.close()
