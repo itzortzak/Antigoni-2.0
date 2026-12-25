@@ -1,5 +1,4 @@
-# Private bank and standalone build; intentional publication requires separate approval
-data/questions.json
+# Standalone generated build and local test artifacts
 Antigoni_2.0_Alpha.html
 __pycache__/
 .DS_Store
