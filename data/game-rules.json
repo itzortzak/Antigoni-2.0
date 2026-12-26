@@ -4,14 +4,15 @@
   "project": "Antigoni 2.0",
   "status": "design_for_review",
   "bank": {
-    "filename": "Antigoni_2.0_Stadio_3_500_Questions.json",
+    "filename": "questions.json",
     "schema_version": "1.1.0",
     "expected_count": 500,
     "correct_index_base": 0,
-    "sha256": "db5043b36c72c2ae4d971c0364bba5b747dfbc3a9ad6cefa769850599445a41f",
+    "sha256": "78e290874d6c7b27c943f66f392d71c84b4bf9e58ba2b0cfca586b8b0a76110b",
     "status": "stage_3_editorially_reviewed_pending_teacher_and_pilot",
     "learner_release_gate": "teacher_approval_and_pilot_release_decision",
-    "require_explicit_provisional_pilot": true
+    "require_explicit_provisional_pilot": true,
+    "content_version": "1.1.1"
   },
   "mode": {
     "practice": {
@@ -215,7 +216,7 @@
     "speed_bonus": 0,
     "rounding": "integer_exact",
     "practice_points": 0,
-    "swap_multiplier": 1.0,
+    "swap_multiplier": 1,
     "swap_counted_as_answer": false,
     "show_raw_accuracy": true,
     "show_unassisted_accuracy": true,

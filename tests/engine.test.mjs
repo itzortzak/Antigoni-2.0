@@ -55,3 +55,16 @@ test('saved progress is normalized without restoring corrupt sessions or unknown
  s.slots[0].order=[0,0,1,2];const out=normalizeSavedState({schema:1,history:{missed:[sid,'unknown',sid],recent:[[sid,'unknown'],null],stats:{practice:{correct:2,attempted:1}}},active:s},hash,byId,rules);assert.equal(out.active,null);assert.deepEqual(out.history.missed,[sid]);assert.deepEqual(out.history.recent,[[sid],[]]);assert.deepEqual(out.history.stats,{});
 });
 test('CSV serialization includes BOM, quoting, newlines and formulas escaped',()=>{assert.equal(csvText([['app_version','role'],['1.0.0','teacher']]),'\ufeff"app_version","role"\r\n"1.0.0","teacher"');assert.equal(csvText([["Α, Β",'α"β','=1+1','  @SUM(A1)','line\nnext']]),'\ufeff"Α, Β","α""β","\'=1+1","\'  @SUM(A1)","line\nnext"');});
+
+
+test('content revision and school-terminology corrections',()=>{
+ assert.equal(bank.content_version,'1.1.1');assert.equal(rules.bank.content_version,'1.1.1');assert.throws(()=>validateBank({...bank,content_version:'1.1.0'},rules));
+ const answer=id=>{const q=byId.get(id);return q.options[q.correct_index]};
+ assert.equal(answer('ANT-P1-030'),'Που απειλούν');assert.equal(answer('ANT-P5-020'),'Χωρίς κτερίσματα (νεκρικά δώρα)');
+ assert.equal(answer('ANT-P3-005'),'Τους άγραφους και απαρασάλευτους νόμους των θεών');
+ assert(bank.questions.every(q=>new Set(q.options).size===4));
+});
+test('bank revision preserves history but does not restore old-bank sessions',()=>{
+ const s=newSession(cfg('challenge',6));s.bankHash='db5043b36c72c2ae4d971c0364bba5b747dfbc3a9ad6cefa769850599445a41f';const sid=bank.questions[0].id;
+ const migrated=normalizeSavedState({schema:1,history:{missed:[sid],recent:[[sid]],stats:{}},active:s},hash,byId,rules);assert.equal(migrated.active,null);assert.deepEqual(migrated.history.missed,[sid]);assert.deepEqual(migrated.history.recent,[[sid]]);
+});
