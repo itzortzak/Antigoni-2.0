@@ -76,7 +76,7 @@ export function points(rules,difficulty,outcome,chorus=false){
 }
 
 export function validateBank(bank,rules) {
-  if(bank?.schema_version!==rules.bank.schema_version || bank.correct_index_base!==0 ||
+  if(bank?.schema_version!==rules.bank.schema_version || (rules.bank.content_version && bank.content_version!==rules.bank.content_version) || bank.correct_index_base!==0 ||
      bank.question_count!==rules.bank.expected_count || bank.questions?.length!==rules.bank.expected_count) throw Error('Μη συμβατή έκδοση ή μέγεθος τράπεζας.');
   if(!Array.isArray(bank.unit_map)||new Set(bank.unit_map.map(u=>u.id)).size!==27) throw Error('Μη έγκυρος χάρτης ενότητας.');
   const units=new Set(bank.unit_map.map(u=>u.id)); const seen=new Set();
