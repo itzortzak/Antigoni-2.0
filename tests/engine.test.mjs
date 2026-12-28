@@ -58,7 +58,7 @@ test('CSV serialization includes BOM, quoting, newlines and formulas escaped',()
 
 
 test('content revision and school-terminology corrections',()=>{
- assert.equal(bank.content_version,'1.1.3');assert.equal(rules.bank.content_version,'1.1.3');assert.throws(()=>validateBank({...bank,content_version:'1.1.0'},rules));
+ assert.equal(bank.content_version,'1.1.4');assert.equal(rules.bank.content_version,'1.1.4');assert.throws(()=>validateBank({...bank,content_version:'1.1.0'},rules));
  const answer=id=>{const q=byId.get(id);return q.options[q.correct_index]};
  assert.equal(answer('ANT-P1-030'),'Που απειλούν');assert.equal(answer('ANT-P5-020'),'Χωρίς κτερίσματα (νεκρικά δώρα)');
  assert.equal(answer('ANT-P3-005'),'Τους άγραφους και απαρασάλευτους νόμους των θεών');
@@ -75,4 +75,11 @@ test('second school-language review: speakers and lexical precision',()=>{
  assert.match(byId.get('ANT-P2-013').explanation,/κορυφαίο του Χορού/);
  assert.match(byId.get('ANT-P2-023').explanation,/συναίρεση/);
  assert.equal(answer('ANT-P3-020'),'Ότι έκανες');
+});
+
+test('third school-language review: Haemon and Teiresias',()=>{
+ const answer=id=>{const q=byId.get(id);return q.options[q.correct_index]};
+ assert.match(byId.get('ANT-P4-014').explanation,/ίδιου του Χορού/);
+ assert.equal(answer('ANT-P5-002'),'Είναι ένα από τα παιδιά του');
+ assert.equal(answer('ANT-P5-020'),'Χωρίς κτερίσματα (νεκρικά δώρα)');
 });

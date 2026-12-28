@@ -8,11 +8,11 @@
     "schema_version": "1.1.0",
     "expected_count": 500,
     "correct_index_base": 0,
-    "sha256": "d2c3da91bd755620abafcad345fa0d10bc173ce097f03960db925871f4174b80",
+    "sha256": "92ac8af1dd7310a77c761adab76ed597f83b766da18a9b0daaed71ef1be71785",
     "status": "stage_3_editorially_reviewed_pending_teacher_and_pilot",
     "learner_release_gate": "teacher_approval_and_pilot_release_decision",
     "require_explicit_provisional_pilot": true,
-    "content_version": "1.1.3"
+    "content_version": "1.1.4"
   },
   "mode": {
     "practice": {
