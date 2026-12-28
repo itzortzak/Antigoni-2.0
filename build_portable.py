@@ -15,6 +15,6 @@ for ident,payload in [('embedded-rules',rules.read_bytes()),('embedded-bank',raw
     scripts.append('<script type="application/octet-stream" id="'+ident+'">'+base64.b64encode(payload).decode('ascii')+'</script>')
 scripts.append('<script>\n'+(engine+'\n'+app).replace('</script','<\\/script')+'\n</script>')
 html=html.replace('<script type="module" src="./src/app.mjs"></script>','\n'.join(scripts))
-out=pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else root/'Antigoni_2.0_v1.0.2-rc.1.html'
+out=pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else root/'Antigoni_2.0_v1.0.2-rc.2.html'
 out.write_text(html,encoding='utf-8')
 print(out, out.stat().st_size)
