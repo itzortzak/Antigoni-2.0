@@ -58,7 +58,7 @@ test('CSV serialization includes BOM, quoting, newlines and formulas escaped',()
 
 
 test('content revision and school-terminology corrections',()=>{
- assert.equal(bank.content_version,'1.1.1');assert.equal(rules.bank.content_version,'1.1.1');assert.throws(()=>validateBank({...bank,content_version:'1.1.0'},rules));
+ assert.equal(bank.content_version,'1.1.2');assert.equal(rules.bank.content_version,'1.1.2');assert.throws(()=>validateBank({...bank,content_version:'1.1.0'},rules));
  const answer=id=>{const q=byId.get(id);return q.options[q.correct_index]};
  assert.equal(answer('ANT-P1-030'),'Που απειλούν');assert.equal(answer('ANT-P5-020'),'Χωρίς κτερίσματα (νεκρικά δώρα)');
  assert.equal(answer('ANT-P3-005'),'Τους άγραφους και απαρασάλευτους νόμους των θεών');
