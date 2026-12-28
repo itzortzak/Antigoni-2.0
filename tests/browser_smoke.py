@@ -2,7 +2,7 @@ from playwright.sync_api import sync_playwright
 from pathlib import Path
 import json, os
 root=Path(__file__).resolve().parents[1]
-html=Path(os.environ.get('PORTABLE_FILE',str(root/'Antigoni_2.0_v1.0.2-rc.3.html'))).resolve().as_uri()
+html=Path(os.environ.get('PORTABLE_FILE',str(root/'Antigoni_2.0_v1.0.2-rc.4.html'))).resolve().as_uri()
 screens=root/'docs'/'test-artifacts'; screens.mkdir(parents=True,exist_ok=True); errors=[]
 with sync_playwright() as p:
     browser=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'),headless=True,args=['--no-sandbox'])
@@ -116,11 +116,11 @@ with sync_playwright() as p:
     with bp.expect_download() as dl: bp.locator('#pilot-survey button[type="submit"]').click()
     import csv
     with open(dl.value.path(),encoding='utf-8-sig',newline='') as f: rows=list(csv.reader(f))
-    assert rows[1]==['1.0.2-rc.3','student','practice','4','4','4','4','4','none']
+    assert rows[1]==['1.0.2-rc.4','student','practice','4','4','4','4','4','none']
     bp.locator('[data-action="survey-back"]').click();bp.locator('[data-mode="classroom"]').click()
     bp.locator('#pilot').check();bp.locator('#preview').click();bp.locator('[data-action="begin"]').click()
     # Read expected answer from bank for synthetic regression only, not a classroom response.
-    state=bp.evaluate("JSON.parse(localStorage.getItem('antigoni2:release:v1.0.2-rc.3'))")
+    state=bp.evaluate("JSON.parse(localStorage.getItem('antigoni2:release:v1.0.2-rc.4'))")
     qid=state['active']['slots'][0]['id']; q=next(q for q in json.loads((root/'data/questions.json').read_text())['questions'] if q['id']==qid)
     bp.locator(f'.option[data-index="{q["correct_index"]}"]').click();bp.locator('[data-action="lock"]').click()
     assert bp.locator('.team-row.active span').inner_text()=='0 π.'
