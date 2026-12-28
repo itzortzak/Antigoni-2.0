@@ -4837,13 +4837,13 @@
       "prompt": "Πώς δικαιολογεί η Ισμήνη την άρνησή της να θάψει τον Πολυνείκη;",
       "stimulus": null,
       "options": [
-        "Σέβεται τους θεϊκούς νόμους, αλλά θεωρεί ότι δεν έχει τη δύναμη να αντισταθεί στην εξουσία",
+        "Δεν περιφρονεί τα σχετικά με την ταφή, αλλά δηλώνει αδύναμη να ενεργήσει ενάντια στη θέληση των πολιτών",
         "Συμφωνεί ότι ο Πολυνείκης δεν είναι αδελφός της",
         "Αρνείται όλους τους θεϊκούς νόμους",
         "Θεωρεί άδικη και την ταφή του Ετεοκλή"
       ],
       "correct_index": 0,
-      "explanation": "Η διαφωνία δεν αφορά απαραιτήτως την πίστη αλλά την πράξη.",
+      "explanation": "Η Ισμήνη δεν περιφρονεί το χρέος της ταφής, αλλά δηλώνει ότι δεν έχει τη δύναμη να ενεργήσει ενάντια στη θέληση των πολιτών (στ. 78–79).",
       "source": {
         "id": "school_textbook",
         "printed_pages": "42–43",
@@ -9735,7 +9735,7 @@
         "supplementary_refs": [
           {
             "source_id": "patakis",
-            "printed_pages": "217",
+            "printed_pages": "217–218",
             "kind": "verified_excerpt"
           }
         ]
@@ -11371,10 +11371,10 @@
       "prompt": "Ποια επιφύλαξη εκφράζει ο Φύλακας για τις κρίσεις του Κρέοντα;",
       "stimulus": null,
       "options": [
-        "Κάθε υποψία αποτελεί απόδειξη",
+        "Ότι κάθε υποψία αποτελεί απόδειξη",
         "Ότι όποιος σχηματίζει μια γνώμη μπορεί να κάνει λάθος",
-        "Μόνο ο Κρέων δικαιούται να σκέφτεται",
-        "Κάθε γνώμη είναι βέβαιη"
+        "Ότι μόνο ο Κρέων δικαιούται να σκέφτεται",
+        "Ότι κάθε γνώμη είναι βέβαιη"
       ],
       "correct_index": 1,
       "explanation": "Ο Φύλακας παρατηρεί ότι είναι φοβερό να σχηματίζει κάποιος μια γνώμη και να είναι λανθασμένη.",
@@ -12628,7 +12628,7 @@
         "supplementary_refs": [
           {
             "source_id": "volonakis",
-            "printed_pages": "165",
+            "printed_pages": "165–166",
             "kind": "verified_excerpt"
           }
         ]
@@ -12696,7 +12696,7 @@
         "supplementary_refs": [
           {
             "source_id": "volonakis",
-            "printed_pages": "165",
+            "printed_pages": "165–166",
             "kind": "verified_excerpt"
           }
         ]
@@ -13645,7 +13645,7 @@
           {
             "source_id": "volonakis",
             "printed_pages": "165",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -14133,7 +14133,7 @@
         "supplementary_refs": [
           {
             "source_id": "patakis",
-            "printed_pages": "314",
+            "printed_pages": "314–315",
             "kind": "verified_excerpt"
           }
         ]
@@ -18383,13 +18383,13 @@
         "P"
       ],
       "difficulty": "easy",
-      "prompt": "Ποια ειρωνική προτροπή απευθύνει ο Κρέων στον Αίμονα για την Αντιγόνη;",
+      "prompt": "Ποια ειρωνική προτροπή απευθύνει ο Κρέων στον Αίμονα σχετικά με τον γάμο της Αντιγόνης;",
       "stimulus": null,
       "options": [
-        "Να παντρευτεί αμέσως τον Αίμονα",
-        "Να γίνει βασίλισσα",
-        "Να βρει σύζυγο στον Άδη",
-        "Να επιστρέψει στο Άργος"
+        "Να επιτρέψει στην Αντιγόνη να παντρευτεί άλλον στη Θήβα",
+        "Να αναβάλει τον γάμο ώσπου να αποκατασταθεί η ειρήνη",
+        "Να αφήσει την Αντιγόνη να βρει σύζυγο στον Άδη",
+        "Να ζητήσει από την Αντιγόνη να επιλέξει σύζυγο στο Άργος"
       ],
       "correct_index": 2,
       "explanation": "Ο Κρέων προτρέπει να παντρευτεί η Αντιγόνη κάποιον στον Άδη. Τα λόγια του αποκτούν τραγική ειρωνεία ενόψει της κατάληξης του Αίμονα.",
@@ -19405,12 +19405,12 @@
           {
             "source_id": "patakis",
             "printed_pages": "597",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "279",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -21121,7 +21121,7 @@
           },
           {
             "source_id": "volonakis",
-            "printed_pages": "279",
+            "printed_pages": "279–280",
             "kind": "verified_excerpt"
           }
         ]
@@ -21203,7 +21203,7 @@
           },
           {
             "source_id": "patakis",
-            "printed_pages": "597",
+            "printed_pages": "597–598",
             "kind": "verified_excerpt"
           }
         ]
@@ -23639,7 +23639,7 @@
         "TA"
       ],
       "difficulty": "medium",
-      "prompt": "Πώς αντιμετωπίζει ο Κρέων τους θρήνους στην αρχή της σκηνής αυτής;",
+      "prompt": "Πώς αντιμετωπίζει ο Κρέων τα μοιρολόγια πριν από την εκτέλεση της ποινής;",
       "stimulus": null,
       "options": [
         "Ως λόγο για νέα ακρόαση της Αντιγόνης",
@@ -25336,7 +25336,7 @@
           },
           {
             "source_id": "volonakis",
-            "printed_pages": "337",
+            "printed_pages": "337–338",
             "kind": "verified_excerpt"
           }
         ]
@@ -26782,7 +26782,7 @@
           {
             "source_id": "volonakis",
             "printed_pages": "363",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -28415,7 +28415,7 @@
         "Τον Άδη"
       ],
       "correct_index": 0,
-      "explanation": "Η τελευταία ωδή αποκτά χαρακτήρα θρησκευτικής επίκλησης.",
+      "explanation": "Ο Χορός επικαλείται τον Διόνυσο ως γιο του Δία και της θυγατέρας του Κάδμου. Η προσφώνηση «Βακχεῦ» ακολουθεί στον στ. 1120.",
       "source": {
         "id": "school_textbook",
         "printed_pages": "124–125",
@@ -28971,7 +28971,7 @@
         "supplementary_refs": [
           {
             "source_id": "volonakis",
-            "printed_pages": "383",
+            "printed_pages": "383–384",
             "kind": "verified_excerpt"
           }
         ]
@@ -29042,7 +29042,7 @@
         "supplementary_refs": [
           {
             "source_id": "volonakis",
-            "printed_pages": "383",
+            "printed_pages": "383–384",
             "kind": "verified_excerpt"
           }
         ]
@@ -29251,7 +29251,7 @@
         "supplementary_refs": [
           {
             "source_id": "volonakis",
-            "printed_pages": "387",
+            "printed_pages": "387–388",
             "kind": "verified_excerpt"
           }
         ]
@@ -29645,7 +29645,7 @@
         "supplementary_refs": [
           {
             "source_id": "volonakis",
-            "printed_pages": "398",
+            "printed_pages": "398–399",
             "kind": "verified_excerpt"
           }
         ]
@@ -30421,7 +30421,7 @@
         "supplementary_refs": [
           {
             "source_id": "volonakis",
-            "printed_pages": "418",
+            "printed_pages": "418–419",
             "kind": "verified_excerpt"
           }
         ]
@@ -30827,12 +30827,12 @@
           {
             "source_id": "patakis",
             "printed_pages": "314",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "188",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -30907,12 +30907,12 @@
           {
             "source_id": "patakis",
             "printed_pages": "314",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "188",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -30984,22 +30984,22 @@
           {
             "source_id": "patakis",
             "printed_pages": "217",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "patakis",
             "printed_pages": "254",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "136",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "165",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -31073,17 +31073,17 @@
           {
             "source_id": "patakis",
             "printed_pages": "497",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "patakis",
             "printed_pages": "597",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "279",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -31155,12 +31155,12 @@
           {
             "source_id": "patakis",
             "printed_pages": "314",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "188",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -31232,37 +31232,37 @@
           {
             "source_id": "patakis",
             "printed_pages": "314",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "patakis",
             "printed_pages": "415",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "patakis",
             "printed_pages": "497",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "patakis",
             "printed_pages": "597",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "188",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "225",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "279",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -31334,17 +31334,17 @@
           {
             "source_id": "patakis",
             "printed_pages": "217",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "136",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "363",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -31416,12 +31416,12 @@
           {
             "source_id": "patakis",
             "printed_pages": "597",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "279",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -31631,17 +31631,17 @@
           {
             "source_id": "volonakis",
             "printed_pages": "387",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "398",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "418",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -31709,22 +31709,22 @@
           {
             "source_id": "volonakis",
             "printed_pages": "383",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "387",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "398",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "418",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -31796,17 +31796,17 @@
           {
             "source_id": "patakis",
             "printed_pages": "314",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "188",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "418",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -31936,17 +31936,17 @@
           {
             "source_id": "volonakis",
             "printed_pages": "387",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "398",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "418",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -32020,12 +32020,12 @@
           {
             "source_id": "patakis",
             "printed_pages": "415",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "225",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -32099,17 +32099,17 @@
           {
             "source_id": "patakis",
             "printed_pages": "217",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "patakis",
             "printed_pages": "254",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "136",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -32179,92 +32179,92 @@
           {
             "source_id": "patakis",
             "printed_pages": "217",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "patakis",
             "printed_pages": "254",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "patakis",
             "printed_pages": "314",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "patakis",
             "printed_pages": "415",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "patakis",
             "printed_pages": "497",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "patakis",
             "printed_pages": "597",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "136",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "165",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "188",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "225",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "279",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "337",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "363",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "373",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "383",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "387",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "398",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           },
           {
             "source_id": "volonakis",
             "printed_pages": "418",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -32336,7 +32336,7 @@
           {
             "source_id": "volonakis",
             "printed_pages": "363",
-            "kind": "verified_excerpt"
+            "kind": "section_locator"
           }
         ]
       },
@@ -33332,5 +33332,5 @@
     "teacher_approval": false,
     "classroom_pilot": false
   },
-  "content_version": "1.1.6"
+  "content_version": "1.1.7"
 }
