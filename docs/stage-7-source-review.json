@@ -1,0 +1,6728 @@
+{
+  "date": "2026-12-28",
+  "changes": [
+    {
+      "id": "ANT-P1-019",
+      "fields": {
+        "options": {
+          "before": [
+            "Σέβεται τους θεϊκούς νόμους, αλλά θεωρεί ότι δεν έχει τη δύναμη να αντισταθεί στην εξουσία",
+            "Συμφωνεί ότι ο Πολυνείκης δεν είναι αδελφός της",
+            "Αρνείται όλους τους θεϊκούς νόμους",
+            "Θεωρεί άδικη και την ταφή του Ετεοκλή"
+          ],
+          "after": [
+            "Δεν περιφρονεί τα σχετικά με την ταφή, αλλά δηλώνει αδύναμη να ενεργήσει ενάντια στη θέληση των πολιτών",
+            "Συμφωνεί ότι ο Πολυνείκης δεν είναι αδελφός της",
+            "Αρνείται όλους τους θεϊκούς νόμους",
+            "Θεωρεί άδικη και την ταφή του Ετεοκλή"
+          ]
+        },
+        "explanation": {
+          "before": "Η διαφωνία δεν αφορά απαραιτήτως την πίστη αλλά την πράξη.",
+          "after": "Η Ισμήνη δεν περιφρονεί το χρέος της ταφής, αλλά δηλώνει ότι δεν έχει τη δύναμη να ενεργήσει ενάντια στη θέληση των πολιτών (στ. 78–79)."
+        }
+      }
+    },
+    {
+      "id": "ANT-P2-008",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "62–63",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 62–63)",
+            "verse_reference": "302–303",
+            "original_text_pages": "62",
+            "translation_pages": "",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "217",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "62–63",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 62–63)",
+            "verse_reference": "302–303",
+            "original_text_pages": "62",
+            "translation_pages": "",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "217–218",
+                "kind": "verified_excerpt"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-TA2-006",
+      "fields": {
+        "options": {
+          "before": [
+            "Κάθε υποψία αποτελεί απόδειξη",
+            "Ότι όποιος σχηματίζει μια γνώμη μπορεί να κάνει λάθος",
+            "Μόνο ο Κρέων δικαιούται να σκέφτεται",
+            "Κάθε γνώμη είναι βέβαιη"
+          ],
+          "after": [
+            "Ότι κάθε υποψία αποτελεί απόδειξη",
+            "Ότι όποιος σχηματίζει μια γνώμη μπορεί να κάνει λάθος",
+            "Ότι μόνο ο Κρέων δικαιούται να σκέφτεται",
+            "Ότι κάθε γνώμη είναι βέβαιη"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ANT-TA3-002",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "68–69",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 68–69)",
+            "verse_reference": "384–390",
+            "original_text_pages": "68",
+            "translation_pages": "69",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "165",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "68–69",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 68–69)",
+            "verse_reference": "384–390",
+            "original_text_pages": "68",
+            "translation_pages": "69",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "165–166",
+                "kind": "verified_excerpt"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-TA3-003",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "68–69",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 68–69)",
+            "verse_reference": "388–394",
+            "original_text_pages": "68",
+            "translation_pages": "69",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "165",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "68–69",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 68–69)",
+            "verse_reference": "388–394",
+            "original_text_pages": "68",
+            "translation_pages": "69",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "165–166",
+                "kind": "verified_excerpt"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-TA3-018",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "68–73",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 68–73)",
+            "verse_reference": "376–440",
+            "original_text_pages": "68, 70, 72",
+            "translation_pages": "69, 71, 73",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "165",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "68–73",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 68–73)",
+            "verse_reference": "376–440",
+            "original_text_pages": "68, 70, 72",
+            "translation_pages": "69, 71, 73",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "165",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-P3-007",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "74–75",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 74–75)",
+            "verse_reference": "458–460",
+            "original_text_pages": "74",
+            "translation_pages": "",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "314",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "74–75",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 74–75)",
+            "verse_reference": "458–460",
+            "original_text_pages": "74",
+            "translation_pages": "",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "314–315",
+                "kind": "verified_excerpt"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-P4-007",
+      "fields": {
+        "prompt": {
+          "before": "Ποια ειρωνική προτροπή απευθύνει ο Κρέων στον Αίμονα για την Αντιγόνη;",
+          "after": "Ποια ειρωνική προτροπή απευθύνει ο Κρέων στον Αίμονα σχετικά με τον γάμο της Αντιγόνης;"
+        },
+        "options": {
+          "before": [
+            "Να παντρευτεί αμέσως τον Αίμονα",
+            "Να γίνει βασίλισσα",
+            "Να βρει σύζυγο στον Άδη",
+            "Να επιστρέψει στο Άργος"
+          ],
+          "after": [
+            "Να επιτρέψει στην Αντιγόνη να παντρευτεί άλλον στη Θήβα",
+            "Να αναβάλει τον γάμο ώσπου να αποκατασταθεί η ειρήνη",
+            "Να αφήσει την Αντιγόνη να βρει σύζυγο στον Άδη",
+            "Να ζητήσει από την Αντιγόνη να επιλέξει σύζυγο στο Άργος"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ANT-P4-023",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "94–95",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 94–95)",
+            "verse_reference": "719–725",
+            "original_text_pages": "94",
+            "translation_pages": "",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "597",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "94–95",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 94–95)",
+            "verse_reference": "719–725",
+            "original_text_pages": "94",
+            "translation_pages": "",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "597",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-TA5-003",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "94",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 94)",
+            "verse_reference": "730–733",
+            "original_text_pages": "94",
+            "translation_pages": "",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "597–667",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279–303",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "597",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "94",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 94)",
+            "verse_reference": "730–733",
+            "original_text_pages": "94",
+            "translation_pages": "",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "597–667",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279–303",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "597",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279–280",
+                "kind": "verified_excerpt"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-TA5-004",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "94",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 94)",
+            "verse_reference": "734–739",
+            "original_text_pages": "94",
+            "translation_pages": "",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "597–667",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279–303",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "597",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "94",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 94)",
+            "verse_reference": "734–739",
+            "original_text_pages": "94",
+            "translation_pages": "",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "597–667",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279–303",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "597–598",
+                "kind": "verified_excerpt"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-TA7-016",
+      "fields": {
+        "prompt": {
+          "before": "Πώς αντιμετωπίζει ο Κρέων τους θρήνους στην αρχή της σκηνής αυτής;",
+          "after": "Πώς αντιμετωπίζει ο Κρέων τα μοιρολόγια πριν από την εκτέλεση της ποινής;"
+        }
+      }
+    },
+    {
+      "id": "ANT-TS6-002",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "114",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 114)",
+            "verse_reference": "991–995",
+            "original_text_pages": "114",
+            "translation_pages": "",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "337–362",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "721–722",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "337",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "114",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 114)",
+            "verse_reference": "991–995",
+            "original_text_pages": "114",
+            "translation_pages": "",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "337–362",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "721–722",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "337–338",
+                "kind": "verified_excerpt"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-P5-013",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "120–121",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 120–121)",
+            "verse_reference": "1064–1090",
+            "original_text_pages": "120",
+            "translation_pages": "",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "363",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "120–121",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 120–121)",
+            "verse_reference": "1064–1090",
+            "original_text_pages": "120",
+            "translation_pages": "",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "363",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-TS8-001",
+      "fields": {
+        "explanation": {
+          "before": "Η τελευταία ωδή αποκτά χαρακτήρα θρησκευτικής επίκλησης.",
+          "after": "Ο Χορός επικαλείται τον Διόνυσο ως γιο του Δία και της θυγατέρας του Κάδμου. Η προσφώνηση «Βακχεῦ» ακολουθεί στον στ. 1120."
+        }
+      }
+    },
+    {
+      "id": "ANT-TS8-009",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "124–127",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 124–127)",
+            "verse_reference": "1115–1153",
+            "original_text_pages": "124, 126",
+            "translation_pages": "125, 127",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "383",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "124–127",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 124–127)",
+            "verse_reference": "1115–1153",
+            "original_text_pages": "124, 126",
+            "translation_pages": "125, 127",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "383–384",
+                "kind": "verified_excerpt"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-TS8-010",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "124–127, 192–193",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 124–127, 192–193)",
+            "verse_reference": "1115–1153",
+            "original_text_pages": "124, 126",
+            "translation_pages": "125, 127",
+            "commentary_pages": "192–193",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "383",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "124–127, 192–193",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 124–127, 192–193)",
+            "verse_reference": "1115–1153",
+            "original_text_pages": "124, 126",
+            "translation_pages": "125, 127",
+            "commentary_pages": "192–193",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "383–384",
+                "kind": "verified_excerpt"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-TS9-003",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "126–127",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 126–127)",
+            "verse_reference": "1161–1165",
+            "original_text_pages": "126",
+            "translation_pages": "127",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "387",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "126–127",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 126–127)",
+            "verse_reference": "1161–1165",
+            "original_text_pages": "126",
+            "translation_pages": "127",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "387–388",
+                "kind": "verified_excerpt"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-TS9-009",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "128–129",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 128–129)",
+            "verse_reference": "1192–1195",
+            "original_text_pages": "128",
+            "translation_pages": "129",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "398",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "128–129",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 128–129)",
+            "verse_reference": "1192–1195",
+            "original_text_pages": "128",
+            "translation_pages": "129",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "398–399",
+                "kind": "verified_excerpt"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-TS9-021",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "134–135",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 134–135)",
+            "verse_reference": "1277–1284",
+            "original_text_pages": "134",
+            "translation_pages": "135",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "418",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "134–135",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 134–135)",
+            "verse_reference": "1277–1284",
+            "original_text_pages": "134",
+            "translation_pages": "135",
+            "commentary_pages": "",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "418–419",
+                "kind": "verified_excerpt"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-002",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "149, 158, 203",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 149, 158, 203)",
+            "verse_reference": "175–210; 450–457",
+            "original_text_pages": "52, 54, 72",
+            "translation_pages": "53, 55",
+            "commentary_pages": "149, 158, 203",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "314",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "188",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "149, 158, 203",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 149, 158, 203)",
+            "verse_reference": "175–210; 450–457",
+            "original_text_pages": "52, 54, 72",
+            "translation_pages": "53, 55",
+            "commentary_pages": "149, 158, 203",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "314",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "188",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-003",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "143–146, 160–165",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 143–146, 160–165)",
+            "verse_reference": "39–99; 441–507",
+            "original_text_pages": "38, 40, 42, 44, 72, 74, 76, 78",
+            "translation_pages": "",
+            "commentary_pages": "143–146, 160–165",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "314",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "188",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "143–146, 160–165",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 143–146, 160–165)",
+            "verse_reference": "39–99; 441–507",
+            "original_text_pages": "38, 40, 42, 44, 72, 74, 76, 78",
+            "translation_pages": "",
+            "commentary_pages": "143–146, 160–165",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "314",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "188",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-004",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "149–155, 158–165",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 149–155, 158–165)",
+            "verse_reference": "223–331; 376–440",
+            "original_text_pages": "56, 58, 60, 62, 64, 68, 70, 72",
+            "translation_pages": "57, 59, 69, 71, 73",
+            "commentary_pages": "149–155, 158–165",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "217",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "254",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "136",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "165",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "149–155, 158–165",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 149–155, 158–165)",
+            "verse_reference": "223–331; 376–440",
+            "original_text_pages": "56, 58, 60, 62, 64, 68, 70, 72",
+            "translation_pages": "57, 59, 69, 71, 73",
+            "commentary_pages": "149–155, 158–165",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "217",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "254",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "136",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "165",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-005",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "155–157, 168–176",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 155–157, 168–176)",
+            "verse_reference": "332–375; 631–725",
+            "original_text_pages": "66, 68, 86, 88, 90, 92, 94",
+            "translation_pages": "67, 69",
+            "commentary_pages": "155–157, 168–176",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "497",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "597",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "155–157, 168–176",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 155–157, 168–176)",
+            "verse_reference": "332–375; 631–725",
+            "original_text_pages": "66, 68, 86, 88, 90, 92, 94",
+            "translation_pages": "67, 69",
+            "commentary_pages": "155–157, 168–176",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "497",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "597",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-006",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "158–165, 210–211",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 158–165, 210–211)",
+            "verse_reference": "441–507; 508–525",
+            "original_text_pages": "72, 74, 76, 78",
+            "translation_pages": "",
+            "commentary_pages": "158–165, 210–211",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "314",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "188",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "158–165, 210–211",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 158–165, 210–211)",
+            "verse_reference": "441–507; 508–525",
+            "original_text_pages": "72, 74, 76, 78",
+            "translation_pages": "",
+            "commentary_pages": "158–165, 210–211",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "314",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "188",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-007",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "158–166, 168–176",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 158–166, 168–176)",
+            "verse_reference": "441–581; 631–725",
+            "original_text_pages": "72, 74, 76, 78, 80, 82, 86, 88, 90, 92, 94",
+            "translation_pages": "",
+            "commentary_pages": "158–166, 168–176",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "314",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "415",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "497",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "597",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "188",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "225",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "158–166, 168–176",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 158–166, 168–176)",
+            "verse_reference": "441–581; 631–725",
+            "original_text_pages": "72, 74, 76, 78, 80, 82, 86, 88, 90, 92, 94",
+            "translation_pages": "",
+            "commentary_pages": "158–166, 168–176",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "314",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "415",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "497",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "597",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "188",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "225",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-008",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "149–155, 190–192",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 149–155, 190–192)",
+            "verse_reference": "280–314; 1033–1090",
+            "original_text_pages": "60, 62, 116, 118, 120",
+            "translation_pages": "",
+            "commentary_pages": "149–155, 190–192",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "217",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "136",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "363",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "149–155, 190–192",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 149–155, 190–192)",
+            "verse_reference": "280–314; 1033–1090",
+            "original_text_pages": "60, 62, 116, 118, 120",
+            "translation_pages": "",
+            "commentary_pages": "149–155, 190–192",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "217",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "136",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "363",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-009",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "168–176, 186–192",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 168–176, 186–192)",
+            "verse_reference": "683–725; 1023–1032",
+            "original_text_pages": "90, 92, 94, 116",
+            "translation_pages": "",
+            "commentary_pages": "168–176, 186–192",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "597",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "168–176, 186–192",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 168–176, 186–192)",
+            "verse_reference": "683–725; 1023–1032",
+            "original_text_pages": "90, 92, 94, 116",
+            "translation_pages": "",
+            "commentary_pages": "168–176, 186–192",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "597",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-012",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "179–185, 194–202",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 179–185, 194–202)",
+            "verse_reference": "801–943; 1155–1353",
+            "original_text_pages": "100, 102, 104, 106, 108, 110, 126, 128, 130, 132, 134, 136, 138",
+            "translation_pages": "101, 103, 105, 107, 109, 111, 127, 129, 131, 133, 135, 137",
+            "commentary_pages": "179–185, 194–202",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "387",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "398",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "418",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "179–185, 194–202",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 179–185, 194–202)",
+            "verse_reference": "801–943; 1155–1353",
+            "original_text_pages": "100, 102, 104, 106, 108, 110, 126, 128, 130, 132, 134, 136, 138",
+            "translation_pages": "101, 103, 105, 107, 109, 111, 127, 129, 131, 133, 135, 137",
+            "commentary_pages": "179–185, 194–202",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "387",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "398",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "418",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-013",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "192–194, 194–202",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 192–194, 194–202)",
+            "verse_reference": "1115–1353",
+            "original_text_pages": "124, 126, 128, 130, 132, 134, 136, 138",
+            "translation_pages": "125, 127, 129, 131, 133, 135, 137",
+            "commentary_pages": "192–202",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "383",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "387",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "398",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "418",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "192–194, 194–202",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 192–194, 194–202)",
+            "verse_reference": "1115–1353",
+            "original_text_pages": "124, 126, 128, 130, 132, 134, 136, 138",
+            "translation_pages": "125, 127, 129, 131, 133, 135, 137",
+            "commentary_pages": "192–202",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "383",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "387",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "398",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "418",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-014",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "160–165, 194–202",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 160–165, 194–202)",
+            "verse_reference": "441–507; 1261–1325",
+            "original_text_pages": "72, 74, 76, 78, 132, 134, 136",
+            "translation_pages": "133, 135, 137",
+            "commentary_pages": "160–165, 194–202",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "314",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "188",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "418",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "160–165, 194–202",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 160–165, 194–202)",
+            "verse_reference": "441–507; 1261–1325",
+            "original_text_pages": "72, 74, 76, 78, 132, 134, 136",
+            "translation_pages": "133, 135, 137",
+            "commentary_pages": "160–165, 194–202",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "314",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "188",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "418",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-016",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "13–14, 194–204",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 13–14, 194–204)",
+            "verse_reference": "1155–1353",
+            "original_text_pages": "126, 128, 130, 132, 134, 136, 138",
+            "translation_pages": "127, 129, 131, 133, 135, 137",
+            "commentary_pages": "194–204",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "387",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "398",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "418",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "13–14, 194–204",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 13–14, 194–204)",
+            "verse_reference": "1155–1353",
+            "original_text_pages": "126, 128, 130, 132, 134, 136, 138",
+            "translation_pages": "127, 129, 131, 133, 135, 137",
+            "commentary_pages": "194–204",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "387",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "398",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "418",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-017",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "143–146, 158–166",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 143–146, 158–166)",
+            "verse_reference": "1–99; 526–581",
+            "original_text_pages": "36, 38, 40, 42, 44, 78, 80, 82",
+            "translation_pages": "",
+            "commentary_pages": "143–146, 158–166",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "415",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "225",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "143–146, 158–166",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 143–146, 158–166)",
+            "verse_reference": "1–99; 526–581",
+            "original_text_pages": "36, 38, 40, 42, 44, 78, 80, 82",
+            "translation_pages": "",
+            "commentary_pages": "143–146, 158–166",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "415",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "225",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-018",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "143–146, 149–155, 203",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 143–146, 149–155, 203)",
+            "verse_reference": "1–99; 223–331",
+            "original_text_pages": "36, 38, 40, 42, 44, 56, 58, 60, 62, 64",
+            "translation_pages": "57, 59",
+            "commentary_pages": "143–146, 149–155, 203",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "217",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "254",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "136",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "143–146, 149–155, 203",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 143–146, 149–155, 203)",
+            "verse_reference": "1–99; 223–331",
+            "original_text_pages": "36, 38, 40, 42, 44, 56, 58, 60, 62, 64",
+            "translation_pages": "57, 59",
+            "commentary_pages": "143–146, 149–155, 203",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "217",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "254",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "136",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-019",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "143–202, 33",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 143–202, 33)",
+            "verse_reference": "1–1353",
+            "original_text_pages": "36, 38, 40, 42, 44, 46, 48, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100, 102, 104, 106, 108, 110, 112, 114, 116, 118, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138",
+            "translation_pages": "45, 47, 49, 53, 55, 57, 59, 67, 69, 71, 73, 83, 85, 87, 101, 103, 105, 107, 109, 111, 113, 125, 127, 129, 131, 133, 135, 137",
+            "commentary_pages": "143–202",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "217",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "254",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "314",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "415",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "497",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "597",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "136",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "165",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "188",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "225",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "337",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "363",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "373",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "383",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "387",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "398",
+                "kind": "verified_excerpt"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "418",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "143–202, 33",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 143–202, 33)",
+            "verse_reference": "1–1353",
+            "original_text_pages": "36, 38, 40, 42, 44, 46, 48, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100, 102, 104, 106, 108, 110, 112, 114, 116, 118, 120, 122, 124, 126, 128, 130, 132, 134, 136, 138",
+            "translation_pages": "45, 47, 49, 53, 55, 57, 59, 67, 69, 71, 73, 83, 85, 87, 101, 103, 105, 107, 109, 111, 113, 125, 127, 129, 131, 133, 135, 137",
+            "commentary_pages": "143–202",
+            "supplementary_refs": [
+              {
+                "source_id": "patakis",
+                "printed_pages": "217",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "254",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "314",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "415",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "497",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "patakis",
+                "printed_pages": "597",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "136",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "165",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "188",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "225",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "279",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "337",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "363",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "373",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "383",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "387",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "398",
+                "kind": "section_locator"
+              },
+              {
+                "source_id": "volonakis",
+                "printed_pages": "418",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "ANT-G1-020",
+      "fields": {
+        "source": {
+          "before": {
+            "id": "school_textbook",
+            "printed_pages": "208–209, 203",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 208–209, 203)",
+            "verse_reference": "475–479; 1064–1090",
+            "original_text_pages": "74, 120",
+            "translation_pages": "",
+            "commentary_pages": "203, 208–209",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "363",
+                "kind": "verified_excerpt"
+              }
+            ]
+          },
+          "after": {
+            "id": "school_textbook",
+            "printed_pages": "208–209, 203",
+            "citation": "(Δρακόπουλος κ.ά. χ.χ.: 208–209, 203)",
+            "verse_reference": "475–479; 1064–1090",
+            "original_text_pages": "74, 120",
+            "translation_pages": "",
+            "commentary_pages": "203, 208–209",
+            "supplementary_refs": [
+              {
+                "source_id": "volonakis",
+                "printed_pages": "363",
+                "kind": "section_locator"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "locators": [
+    {
+      "id": "ANT-P1-001",
+      "verses": "1–3",
+      "printed_pages": "36",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-005",
+      "verses": "18–19",
+      "printed_pages": "36",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-008",
+      "verses": "31–34",
+      "printed_pages": "38",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-010",
+      "verses": "37–38",
+      "printed_pages": "38",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-012",
+      "verses": "47–48",
+      "printed_pages": "40",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-014",
+      "verses": "53–54",
+      "printed_pages": "40",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-019",
+      "verses": "78–79",
+      "printed_pages": "42",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-021",
+      "verses": "88",
+      "printed_pages": "42",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-023",
+      "verses": "98–99",
+      "printed_pages": "44",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-024",
+      "verses": "1",
+      "printed_pages": "36",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-025",
+      "verses": "1",
+      "printed_pages": "36",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-026",
+      "verses": "2",
+      "printed_pages": "36",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-027",
+      "verses": "2",
+      "printed_pages": "36",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-028",
+      "verses": "8",
+      "printed_pages": "36",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-029",
+      "verses": "8",
+      "printed_pages": "36",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-036",
+      "verses": "24",
+      "printed_pages": "38",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-037",
+      "verses": "24",
+      "printed_pages": "38",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-038",
+      "verses": "28",
+      "printed_pages": "38",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-039",
+      "verses": "28",
+      "printed_pages": "38",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-040",
+      "verses": "29",
+      "printed_pages": "38",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-041",
+      "verses": "29",
+      "printed_pages": "38",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-042",
+      "verses": "43",
+      "printed_pages": "40",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-043",
+      "verses": "43",
+      "printed_pages": "40",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-044",
+      "verses": "47",
+      "printed_pages": "40",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-045",
+      "verses": "47",
+      "printed_pages": "40",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-046",
+      "verses": "49",
+      "printed_pages": "40",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-047",
+      "verses": "49",
+      "printed_pages": "40",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-050",
+      "verses": "67",
+      "printed_pages": "42",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-051",
+      "verses": "67",
+      "printed_pages": "42",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-052",
+      "verses": "72",
+      "printed_pages": "42",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-053",
+      "verses": "72",
+      "printed_pages": "42",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-054",
+      "verses": "91",
+      "printed_pages": "44",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P1-055",
+      "verses": "91",
+      "printed_pages": "44",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS1-002",
+      "verses": "106–109",
+      "printed_pages": "44",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS1-006",
+      "verses": "141–143",
+      "printed_pages": "48",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS1-009",
+      "verses": "152–154",
+      "printed_pages": "48",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA1-001",
+      "verses": "162–163",
+      "printed_pages": "52",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA1-006",
+      "verses": "182–183",
+      "printed_pages": "52",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA1-012",
+      "verses": "211–214",
+      "printed_pages": "54",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA1-022",
+      "verses": "278–279",
+      "printed_pages": "58",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-002",
+      "verses": "282–283",
+      "printed_pages": "60",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-008",
+      "verses": "302–303",
+      "printed_pages": "62",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-010",
+      "verses": "306–309",
+      "printed_pages": "62",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-014",
+      "verses": "281",
+      "printed_pages": "60",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-015",
+      "verses": "281",
+      "printed_pages": "60",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-016",
+      "verses": "286",
+      "printed_pages": "60",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-017",
+      "verses": "286",
+      "printed_pages": "60",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-018",
+      "verses": "294",
+      "printed_pages": "60",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-019",
+      "verses": "294",
+      "printed_pages": "60",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-020",
+      "verses": "296",
+      "printed_pages": "60",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-021",
+      "verses": "296",
+      "printed_pages": "60",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-022",
+      "verses": "302",
+      "printed_pages": "62",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-023",
+      "verses": "302",
+      "printed_pages": "62",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-024",
+      "verses": "314",
+      "printed_pages": "62",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P2-025",
+      "verses": "314",
+      "printed_pages": "62",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA2-002",
+      "verses": "316–318",
+      "printed_pages": "62",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA2-003",
+      "verses": "318–319",
+      "printed_pages": "62",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA2-005",
+      "verses": "322",
+      "printed_pages": "62",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA2-006",
+      "verses": "323",
+      "printed_pages": "62",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS2-001",
+      "verses": "332–333",
+      "printed_pages": "66",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS2-006",
+      "verses": "353–355",
+      "printed_pages": "66",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS2-008",
+      "verses": "361–362",
+      "printed_pages": "66",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS2-009",
+      "verses": "363–364",
+      "printed_pages": "66",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA3-007",
+      "verses": "406–409",
+      "printed_pages": "70",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA3-009",
+      "verses": "413–414",
+      "printed_pages": "70",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA3-012",
+      "verses": "426–428",
+      "printed_pages": "70, 72",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA3-015",
+      "verses": "436–438",
+      "printed_pages": "72",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-001",
+      "verses": "441–443",
+      "printed_pages": "72",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-003",
+      "verses": "446–449",
+      "printed_pages": "72",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-006",
+      "verses": "456–457",
+      "printed_pages": "72",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-011",
+      "verses": "471–472",
+      "printed_pages": "74",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-013",
+      "verses": "477–479",
+      "printed_pages": "74",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-020",
+      "verses": "442",
+      "printed_pages": "72",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-021",
+      "verses": "442",
+      "printed_pages": "72",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-022",
+      "verses": "443",
+      "printed_pages": "72",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-023",
+      "verses": "443",
+      "printed_pages": "72",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-024",
+      "verses": "447",
+      "printed_pages": "72",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-025",
+      "verses": "447",
+      "printed_pages": "72",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-028",
+      "verses": "459",
+      "printed_pages": "74",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-029",
+      "verses": "459",
+      "printed_pages": "74",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-034",
+      "verses": "483",
+      "printed_pages": "76",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P3-035",
+      "verses": "483",
+      "printed_pages": "76",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA4-002",
+      "verses": "511–513",
+      "printed_pages": "78",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA4-004",
+      "verses": "521–523",
+      "printed_pages": "78",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA4-008",
+      "verses": "536–537",
+      "printed_pages": "80",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA4-009",
+      "verses": "538–539",
+      "printed_pages": "80",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS3-006",
+      "verses": "611–614",
+      "printed_pages": "84",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS4-001",
+      "verses": "626–627",
+      "printed_pages": "86",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-001",
+      "verses": "631–634",
+      "printed_pages": "86",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-004",
+      "verses": "641–644",
+      "printed_pages": "86",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-007",
+      "verses": "653–654",
+      "printed_pages": "88",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-014",
+      "verses": "681–682",
+      "printed_pages": "90",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-015",
+      "verses": "683–684",
+      "printed_pages": "90",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-019",
+      "verses": "701–704",
+      "printed_pages": "92",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-024",
+      "verses": "632",
+      "printed_pages": "86",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-025",
+      "verses": "632",
+      "printed_pages": "86",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-026",
+      "verses": "636",
+      "printed_pages": "86",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-027",
+      "verses": "636",
+      "printed_pages": "86",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-030",
+      "verses": "653",
+      "printed_pages": "88",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-031",
+      "verses": "653",
+      "printed_pages": "88",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-034",
+      "verses": "673",
+      "printed_pages": "88",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-035",
+      "verses": "673",
+      "printed_pages": "88",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-036",
+      "verses": "681",
+      "printed_pages": "90",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-037",
+      "verses": "681",
+      "printed_pages": "90",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-038",
+      "verses": "689",
+      "printed_pages": "90",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-039",
+      "verses": "689",
+      "printed_pages": "90",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-040",
+      "verses": "707",
+      "printed_pages": "92",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-041",
+      "verses": "707",
+      "printed_pages": "92",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-042",
+      "verses": "714",
+      "printed_pages": "92",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P4-043",
+      "verses": "714",
+      "printed_pages": "92",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA5-001",
+      "verses": "726–727",
+      "printed_pages": "94",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA5-002",
+      "verses": "728–729",
+      "printed_pages": "94",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA5-005",
+      "verses": "739",
+      "printed_pages": "94",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA5-008",
+      "verses": "747–749",
+      "printed_pages": "96",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA5-013",
+      "verses": "766–767",
+      "printed_pages": "98",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA6-001",
+      "verses": "781–782",
+      "printed_pages": "100",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA6-006",
+      "verses": "793–794",
+      "printed_pages": "100",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA7-016",
+      "verses": "883–884",
+      "printed_pages": "106",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA7-018",
+      "verses": "891–894",
+      "printed_pages": "106",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA7-025",
+      "verses": "921–924",
+      "printed_pages": "108",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TA7-028",
+      "verses": "931–934",
+      "printed_pages": "110",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS5-003",
+      "verses": "951–954",
+      "printed_pages": "110",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS6-003",
+      "verses": "996–998",
+      "printed_pages": "114",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS6-006",
+      "verses": "1014",
+      "printed_pages": "116",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P5-002",
+      "verses": "1066–1067",
+      "printed_pages": "120",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P5-003",
+      "verses": "1068–1069",
+      "printed_pages": "120",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P5-005",
+      "verses": "1072–1073",
+      "printed_pages": "120",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P5-007",
+      "verses": "1077–1078",
+      "printed_pages": "120",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P5-008",
+      "verses": "1078–1079",
+      "printed_pages": "120",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P5-011",
+      "verses": "1087",
+      "printed_pages": "120",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P5-014",
+      "verses": "1064",
+      "printed_pages": "120",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P5-015",
+      "verses": "1064",
+      "printed_pages": "120",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P5-018",
+      "verses": "1067",
+      "printed_pages": "120",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P5-019",
+      "verses": "1067",
+      "printed_pages": "120",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P5-020",
+      "verses": "1071",
+      "printed_pages": "120",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P5-021",
+      "verses": "1071",
+      "printed_pages": "120",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P5-024",
+      "verses": "1087",
+      "printed_pages": "120",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-P5-025",
+      "verses": "1087",
+      "printed_pages": "120",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS7-001",
+      "verses": "1091–1094",
+      "printed_pages": "122",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS7-003",
+      "verses": "1098",
+      "printed_pages": "122",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS7-004",
+      "verses": "1099",
+      "printed_pages": "122",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS7-006",
+      "verses": "1102–1104",
+      "printed_pages": "122",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS7-008",
+      "verses": "1107",
+      "printed_pages": "122",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS7-010",
+      "verses": "1113–1114",
+      "printed_pages": "122",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    },
+    {
+      "id": "ANT-TS8-001",
+      "verses": "1115–1117",
+      "printed_pages": "124",
+      "method": "Άμεση αντιπαραβολή σχολικού χωρίου και ορθής επιλογής",
+      "status": "verified"
+    }
+  ],
+  "supplementary_review": [
+    {
+      "id": "ANT-TA1-022",
+      "verse_spans": [
+        [
+          278,
+          279
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-001",
+      "verse_spans": [
+        [
+          280,
+          281
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-001",
+      "verse_spans": [
+        [
+          280,
+          281
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-002",
+      "verse_spans": [
+        [
+          282,
+          283
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-002",
+      "verse_spans": [
+        [
+          282,
+          283
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-003",
+      "verse_spans": [
+        [
+          284,
+          288
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-003",
+      "verse_spans": [
+        [
+          284,
+          288
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-004",
+      "verse_spans": [
+        [
+          289,
+          292
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-005",
+      "verse_spans": [
+        [
+          289,
+          294
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-006",
+      "verse_spans": [
+        [
+          295,
+          301
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-007",
+      "verse_spans": [
+        [
+          296,
+          300
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-008",
+      "verse_spans": [
+        [
+          302,
+          303
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217–218",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο καλύπτεται από δύο διαδοχικές σελίδες."
+    },
+    {
+      "id": "ANT-P2-012",
+      "verse_spans": [
+        [
+          280,
+          280
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-012",
+      "verse_spans": [
+        [
+          280,
+          280
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-013",
+      "verse_spans": [
+        [
+          280,
+          280
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-013",
+      "verse_spans": [
+        [
+          280,
+          280
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-014",
+      "verse_spans": [
+        [
+          281,
+          281
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-014",
+      "verse_spans": [
+        [
+          281,
+          281
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-015",
+      "verse_spans": [
+        [
+          281,
+          281
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-015",
+      "verse_spans": [
+        [
+          281,
+          281
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-016",
+      "verse_spans": [
+        [
+          286,
+          286
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-016",
+      "verse_spans": [
+        [
+          286,
+          286
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-017",
+      "verse_spans": [
+        [
+          286,
+          286
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-017",
+      "verse_spans": [
+        [
+          286,
+          286
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-018",
+      "verse_spans": [
+        [
+          294,
+          294
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-019",
+      "verse_spans": [
+        [
+          294,
+          294
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-020",
+      "verse_spans": [
+        [
+          296,
+          296
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-021",
+      "verse_spans": [
+        [
+          296,
+          296
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-022",
+      "verse_spans": [
+        [
+          302,
+          302
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P2-023",
+      "verse_spans": [
+        [
+          302,
+          302
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA2-001",
+      "verse_spans": [
+        [
+          315,
+          315
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA2-002",
+      "verse_spans": [
+        [
+          316,
+          318
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA2-003",
+      "verse_spans": [
+        [
+          318,
+          319
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA2-004",
+      "verse_spans": [
+        [
+          320,
+          321
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA2-005",
+      "verse_spans": [
+        [
+          322,
+          322
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA2-006",
+      "verse_spans": [
+        [
+          323,
+          323
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA2-007",
+      "verse_spans": [
+        [
+          324,
+          326
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA3-002",
+      "verse_spans": [
+        [
+          384,
+          390
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "165",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "165–166",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο καλύπτεται από δύο διαδοχικές σελίδες."
+    },
+    {
+      "id": "ANT-TA3-003",
+      "verse_spans": [
+        [
+          388,
+          394
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "165",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "165–166",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο καλύπτεται από δύο διαδοχικές σελίδες."
+    },
+    {
+      "id": "ANT-TA3-018",
+      "verse_spans": [
+        [
+          376,
+          440
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "165",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "165",
+        "kind": "section_locator"
+      },
+      "reason": "Η σελίδα τεκμηριώνει μόνο μέρος του δηλωμένου εύρους· δεν δηλώνεται πλήρης αντιστοίχιση."
+    },
+    {
+      "id": "ANT-P3-001",
+      "verse_spans": [
+        [
+          441,
+          443
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-002",
+      "verse_spans": [
+        [
+          444,
+          445
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-003",
+      "verse_spans": [
+        [
+          446,
+          449
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-003",
+      "verse_spans": [
+        [
+          446,
+          449
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-004",
+      "verse_spans": [
+        [
+          450,
+          452
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-004",
+      "verse_spans": [
+        [
+          450,
+          452
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-005",
+      "verse_spans": [
+        [
+          453,
+          455
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-006",
+      "verse_spans": [
+        [
+          456,
+          457
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-007",
+      "verse_spans": [
+        [
+          458,
+          460
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314–315",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο καλύπτεται από δύο διαδοχικές σελίδες."
+    },
+    {
+      "id": "ANT-P3-020",
+      "verse_spans": [
+        [
+          442,
+          442
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-021",
+      "verse_spans": [
+        [
+          442,
+          442
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-022",
+      "verse_spans": [
+        [
+          443,
+          443
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-023",
+      "verse_spans": [
+        [
+          443,
+          443
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-024",
+      "verse_spans": [
+        [
+          447,
+          447
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-024",
+      "verse_spans": [
+        [
+          447,
+          447
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-025",
+      "verse_spans": [
+        [
+          447,
+          447
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-025",
+      "verse_spans": [
+        [
+          447,
+          447
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-026",
+      "verse_spans": [
+        [
+          455,
+          455
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P3-027",
+      "verse_spans": [
+        [
+          455,
+          455
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA4-006",
+      "verse_spans": [
+        [
+          526,
+          530
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA4-006",
+      "verse_spans": [
+        [
+          526,
+          530
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "225",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "225",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA4-007",
+      "verse_spans": [
+        [
+          531,
+          535
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA4-007",
+      "verse_spans": [
+        [
+          531,
+          535
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "225",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "225",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA4-008",
+      "verse_spans": [
+        [
+          536,
+          537
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA4-009",
+      "verse_spans": [
+        [
+          538,
+          539
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA4-010",
+      "verse_spans": [
+        [
+          540,
+          543
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS4-001",
+      "verse_spans": [
+        [
+          626,
+          627
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS4-002",
+      "verse_spans": [
+        [
+          628,
+          630
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P4-001",
+      "verse_spans": [
+        [
+          631,
+          634
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P4-002",
+      "verse_spans": [
+        [
+          635,
+          638
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P4-023",
+      "verse_spans": [
+        [
+          719,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "section_locator"
+      },
+      "reason": "Η σελίδα τεκμηριώνει μόνο μέρος του δηλωμένου εύρους· δεν δηλώνεται πλήρης αντιστοίχιση."
+    },
+    {
+      "id": "ANT-P4-023",
+      "verse_spans": [
+        [
+          719,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "section_locator"
+      },
+      "reason": "Η σελίδα τεκμηριώνει μόνο μέρος του δηλωμένου εύρους· δεν δηλώνεται πλήρης αντιστοίχιση."
+    },
+    {
+      "id": "ANT-P4-024",
+      "verse_spans": [
+        [
+          632,
+          632
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P4-025",
+      "verse_spans": [
+        [
+          632,
+          632
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P4-026",
+      "verse_spans": [
+        [
+          636,
+          636
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P4-027",
+      "verse_spans": [
+        [
+          636,
+          636
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P4-044",
+      "verse_spans": [
+        [
+          725,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P4-044",
+      "verse_spans": [
+        [
+          725,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P4-045",
+      "verse_spans": [
+        [
+          725,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P4-045",
+      "verse_spans": [
+        [
+          725,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA5-001",
+      "verse_spans": [
+        [
+          726,
+          727
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA5-001",
+      "verse_spans": [
+        [
+          726,
+          727
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA5-002",
+      "verse_spans": [
+        [
+          728,
+          729
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA5-002",
+      "verse_spans": [
+        [
+          728,
+          729
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA5-003",
+      "verse_spans": [
+        [
+          730,
+          733
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TA5-003",
+      "verse_spans": [
+        [
+          730,
+          733
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "279–280",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο καλύπτεται από δύο διαδοχικές σελίδες."
+    },
+    {
+      "id": "ANT-TA5-004",
+      "verse_spans": [
+        [
+          734,
+          739
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "597–598",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο καλύπτεται από δύο διαδοχικές σελίδες."
+    },
+    {
+      "id": "ANT-TS6-001",
+      "verse_spans": [
+        [
+          988,
+          990
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "337",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "337",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS6-002",
+      "verse_spans": [
+        [
+          991,
+          995
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "337",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "337–338",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο καλύπτεται από δύο διαδοχικές σελίδες."
+    },
+    {
+      "id": "ANT-P5-001",
+      "verse_spans": [
+        [
+          1064,
+          1065
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P5-002",
+      "verse_spans": [
+        [
+          1066,
+          1067
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P5-003",
+      "verse_spans": [
+        [
+          1068,
+          1069
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P5-004",
+      "verse_spans": [
+        [
+          1070,
+          1071
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P5-005",
+      "verse_spans": [
+        [
+          1072,
+          1073
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P5-013",
+      "verse_spans": [
+        [
+          1064,
+          1090
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "section_locator"
+      },
+      "reason": "Η σελίδα τεκμηριώνει μόνο μέρος του δηλωμένου εύρους· δεν δηλώνεται πλήρης αντιστοίχιση."
+    },
+    {
+      "id": "ANT-P5-014",
+      "verse_spans": [
+        [
+          1064,
+          1064
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P5-015",
+      "verse_spans": [
+        [
+          1064,
+          1064
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P5-016",
+      "verse_spans": [
+        [
+          1064,
+          1065
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P5-017",
+      "verse_spans": [
+        [
+          1065,
+          1065
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P5-018",
+      "verse_spans": [
+        [
+          1067,
+          1067
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P5-019",
+      "verse_spans": [
+        [
+          1067,
+          1067
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P5-020",
+      "verse_spans": [
+        [
+          1071,
+          1071
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-P5-021",
+      "verse_spans": [
+        [
+          1071,
+          1071
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS7-001",
+      "verse_spans": [
+        [
+          1091,
+          1094
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "373",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "373",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS7-002",
+      "verse_spans": [
+        [
+          1095,
+          1097
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "373",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "373",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS7-003",
+      "verse_spans": [
+        [
+          1098,
+          1098
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "373",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "373",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS7-004",
+      "verse_spans": [
+        [
+          1099,
+          1099
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "373",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "373",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS8-001",
+      "verse_spans": [
+        [
+          1115,
+          1117
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS8-002",
+      "verse_spans": [
+        [
+          1115,
+          1117
+        ],
+        [
+          1139,
+          1141
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS8-003",
+      "verse_spans": [
+        [
+          1126,
+          1130
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS8-004",
+      "verse_spans": [
+        [
+          1123,
+          1125
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS8-005",
+      "verse_spans": [
+        [
+          1126,
+          1136
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS8-006",
+      "verse_spans": [
+        [
+          1137,
+          1141
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS8-009",
+      "verse_spans": [
+        [
+          1115,
+          1153
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "383–384",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο καλύπτεται από δύο διαδοχικές σελίδες."
+    },
+    {
+      "id": "ANT-TS8-010",
+      "verse_spans": [
+        [
+          1115,
+          1153
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "383–384",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο καλύπτεται από δύο διαδοχικές σελίδες."
+    },
+    {
+      "id": "ANT-TS9-001",
+      "verse_spans": [
+        [
+          1155,
+          1156
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "387",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "387",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS9-002",
+      "verse_spans": [
+        [
+          1155,
+          1160
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "387",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "387",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS9-003",
+      "verse_spans": [
+        [
+          1161,
+          1165
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "387",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "387–388",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο καλύπτεται από δύο διαδοχικές σελίδες."
+    },
+    {
+      "id": "ANT-TS9-007",
+      "verse_spans": [
+        [
+          1183,
+          1189
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "398",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "398",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS9-008",
+      "verse_spans": [
+        [
+          1190,
+          1191
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "398",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "398",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS9-009",
+      "verse_spans": [
+        [
+          1192,
+          1195
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "398",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "398–399",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο καλύπτεται από δύο διαδοχικές σελίδες."
+    },
+    {
+      "id": "ANT-TS9-019",
+      "verse_spans": [
+        [
+          1257,
+          1265
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS9-020",
+      "verse_spans": [
+        [
+          1266,
+          1276
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο περιλαμβάνεται στην έντυπη σελίδα."
+    },
+    {
+      "id": "ANT-TS9-021",
+      "verse_spans": [
+        [
+          1277,
+          1284
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "418–419",
+        "kind": "verified_excerpt"
+      },
+      "reason": "Το χωρίο καλύπτεται από δύο διαδοχικές σελίδες."
+    },
+    {
+      "id": "ANT-G1-002",
+      "verse_spans": [
+        [
+          175,
+          210
+        ],
+        [
+          450,
+          457
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-002",
+      "verse_spans": [
+        [
+          175,
+          210
+        ],
+        [
+          450,
+          457
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-003",
+      "verse_spans": [
+        [
+          39,
+          99
+        ],
+        [
+          441,
+          507
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-003",
+      "verse_spans": [
+        [
+          39,
+          99
+        ],
+        [
+          441,
+          507
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-004",
+      "verse_spans": [
+        [
+          223,
+          331
+        ],
+        [
+          376,
+          440
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-004",
+      "verse_spans": [
+        [
+          223,
+          331
+        ],
+        [
+          376,
+          440
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-004",
+      "verse_spans": [
+        [
+          223,
+          331
+        ],
+        [
+          376,
+          440
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-004",
+      "verse_spans": [
+        [
+          223,
+          331
+        ],
+        [
+          376,
+          440
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "165",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "165",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-005",
+      "verse_spans": [
+        [
+          332,
+          375
+        ],
+        [
+          631,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-005",
+      "verse_spans": [
+        [
+          332,
+          375
+        ],
+        [
+          631,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-005",
+      "verse_spans": [
+        [
+          332,
+          375
+        ],
+        [
+          631,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-006",
+      "verse_spans": [
+        [
+          441,
+          507
+        ],
+        [
+          508,
+          525
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-006",
+      "verse_spans": [
+        [
+          441,
+          507
+        ],
+        [
+          508,
+          525
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-007",
+      "verse_spans": [
+        [
+          441,
+          581
+        ],
+        [
+          631,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-007",
+      "verse_spans": [
+        [
+          441,
+          581
+        ],
+        [
+          631,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-007",
+      "verse_spans": [
+        [
+          441,
+          581
+        ],
+        [
+          631,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-007",
+      "verse_spans": [
+        [
+          441,
+          581
+        ],
+        [
+          631,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-007",
+      "verse_spans": [
+        [
+          441,
+          581
+        ],
+        [
+          631,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-007",
+      "verse_spans": [
+        [
+          441,
+          581
+        ],
+        [
+          631,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "225",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "225",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-007",
+      "verse_spans": [
+        [
+          441,
+          581
+        ],
+        [
+          631,
+          725
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-008",
+      "verse_spans": [
+        [
+          280,
+          314
+        ],
+        [
+          1033,
+          1090
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-008",
+      "verse_spans": [
+        [
+          280,
+          314
+        ],
+        [
+          1033,
+          1090
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-008",
+      "verse_spans": [
+        [
+          280,
+          314
+        ],
+        [
+          1033,
+          1090
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-009",
+      "verse_spans": [
+        [
+          683,
+          725
+        ],
+        [
+          1023,
+          1032
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-009",
+      "verse_spans": [
+        [
+          683,
+          725
+        ],
+        [
+          1023,
+          1032
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-012",
+      "verse_spans": [
+        [
+          801,
+          943
+        ],
+        [
+          1155,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "387",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "387",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-012",
+      "verse_spans": [
+        [
+          801,
+          943
+        ],
+        [
+          1155,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "398",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "398",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-012",
+      "verse_spans": [
+        [
+          801,
+          943
+        ],
+        [
+          1155,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-013",
+      "verse_spans": [
+        [
+          1115,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-013",
+      "verse_spans": [
+        [
+          1115,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "387",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "387",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-013",
+      "verse_spans": [
+        [
+          1115,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "398",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "398",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-013",
+      "verse_spans": [
+        [
+          1115,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-014",
+      "verse_spans": [
+        [
+          441,
+          507
+        ],
+        [
+          1261,
+          1325
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-014",
+      "verse_spans": [
+        [
+          441,
+          507
+        ],
+        [
+          1261,
+          1325
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-014",
+      "verse_spans": [
+        [
+          441,
+          507
+        ],
+        [
+          1261,
+          1325
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-016",
+      "verse_spans": [
+        [
+          1155,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "387",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "387",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-016",
+      "verse_spans": [
+        [
+          1155,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "398",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "398",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-016",
+      "verse_spans": [
+        [
+          1155,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-017",
+      "verse_spans": [
+        [
+          1,
+          99
+        ],
+        [
+          526,
+          581
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-017",
+      "verse_spans": [
+        [
+          1,
+          99
+        ],
+        [
+          526,
+          581
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "225",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "225",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-018",
+      "verse_spans": [
+        [
+          1,
+          99
+        ],
+        [
+          223,
+          331
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-018",
+      "verse_spans": [
+        [
+          1,
+          99
+        ],
+        [
+          223,
+          331
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-018",
+      "verse_spans": [
+        [
+          1,
+          99
+        ],
+        [
+          223,
+          331
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "217",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "254",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "314",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "415",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "497",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "patakis",
+        "printed_pages": "597",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "136",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "165",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "165",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "188",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "225",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "225",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "279",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "337",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "337",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "373",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "373",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "383",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "387",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "387",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "398",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "398",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-019",
+      "verse_spans": [
+        [
+          1,
+          1353
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "418",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    },
+    {
+      "id": "ANT-G1-020",
+      "verse_spans": [
+        [
+          475,
+          479
+        ],
+        [
+          1064,
+          1090
+        ]
+      ],
+      "before": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "verified_excerpt"
+      },
+      "after": {
+        "source_id": "volonakis",
+        "printed_pages": "363",
+        "kind": "section_locator"
+      },
+      "reason": "Συνθετική ερώτηση: ενδεικτική σελίδα, όχι πλήρης κάλυψη των χωρίων."
+    }
+  ]
+}

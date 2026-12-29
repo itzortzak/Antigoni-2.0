@@ -1,0 +1,549 @@
+{
+  "date": "2026-12-28",
+  "scope": [
+    "P4",
+    "P5"
+  ],
+  "reviewed": 70,
+  "changed": 30,
+  "changes": [
+    {
+      "id": "ANT-P4-002",
+      "fields": {
+        "explanation": {
+          "before": "Οι λέξεις χρηστάς και καλῶς ἡγουμένου θέτουν όρο στην αρχική διαβεβαίωση αφοσίωσης του Αίμονα.",
+          "after": "Οι μετοχές ἔχων και ἡγουμένου επιδέχονται διαφορετική ερμηνεία: ο Αίμων θέτει ως προϋπόθεση τη σωστή καθοδήγηση, ενώ ο Κρέων εκλαμβάνει τα λόγια του ως ανεπιφύλακτη υπακοή."
+        }
+      },
+      "reason": "Ερμηνευτική διάκριση της δισημίας των μετοχών.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 86–87)"
+    },
+    {
+      "id": "ANT-P4-004",
+      "fields": {
+        "options": {
+          "before": [
+            "Να αντιμετωπίζουν τους εχθρούς και να τιμούν τους φίλους του πατέρα",
+            "Να καταργούν τους πατρικούς κανόνες",
+            "Να κυβερνούν ανεξάρτητα",
+            "Να αποφεύγουν κάθε οικογενειακή ευθύνη"
+          ],
+          "after": [
+            "Να ανταποδίδουν κακό στους εχθρούς και να τιμούν τους φίλους του πατέρα όπως εκείνος",
+            "Να καταργούν τους πατρικούς κανόνες",
+            "Να κυβερνούν ανεξάρτητα",
+            "Να αποφεύγουν κάθε οικογενειακή ευθύνη"
+          ]
+        }
+      },
+      "reason": "Πληρέστερη απόδοση της ανταπόδοσης προς φίλους και εχθρούς.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 86–87)"
+    },
+    {
+      "id": "ANT-P4-007",
+      "fields": {
+        "prompt": {
+          "before": "Ποια ειρωνική προτροπή δίνει ο Κρέων για την Αντιγόνη;",
+          "after": "Ποια ειρωνική προτροπή απευθύνει ο Κρέων στον Αίμονα για την Αντιγόνη;"
+        },
+        "explanation": {
+          "before": "Η εικόνα συνδέει την καταδίκη με την ακύρωση του γάμου.",
+          "after": "Ο Κρέων προτρέπει να παντρευτεί η Αντιγόνη κάποιον στον Άδη. Τα λόγια του αποκτούν τραγική ειρωνεία ενόψει της κατάληξης του Αίμονα."
+        }
+      },
+      "reason": "Σαφής προσδιορισμός του αποδέκτη και της τραγικής ειρωνείας.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 88–89)"
+    },
+    {
+      "id": "ANT-P4-008",
+      "fields": {
+        "explanation": {
+          "before": "Η δημόσια συνέπεια ταυτίζεται με την ακαμψία.",
+          "after": "Ο Κρέων επικαλείται την ανάγκη να φανεί συνεπής στη δημόσια διακήρυξή του και να μη διαψευστεί απέναντι στην πόλη."
+        },
+        "options": {
+          "before": [
+            "Δεν θυμάται το διάταγμά του",
+            "Ο Χορός έχει αποκλείσει κάθε αλλαγή",
+            "Ο Αίμων τον υποχρεώνει να επιμείνει",
+            "Δεν θέλει να φανεί ψεύτης απέναντι στην πόλη"
+          ],
+          "after": [
+            "Δεν θυμάται το διάταγμά του",
+            "Ο Χορός έχει αποκλείσει κάθε αλλαγή",
+            "Ο Αίμων τον υποχρεώνει να επιμείνει",
+            "Δεν θέλει να διαψεύσει δημόσια τη διακήρυξή του"
+          ]
+        }
+      },
+      "reason": "Διάκριση της στάσης του Κρέοντα από το πραγματικό δίκαιο.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 88–89)"
+    },
+    {
+      "id": "ANT-P4-010",
+      "fields": {
+        "explanation": {
+          "before": "Η απαίτηση απόλυτης υπακοής αποκαλύπτει την αυταρχική του θέση.",
+          "after": "Ο Κρέων απαιτεί υπακοή και στις άδικες διαταγές. Η αναφορά σε άρχοντα που εκλέγει η πόλη αποτελεί αναχρονισμό ως προς τον μυθικό κόσμο της τραγωδίας."
+        }
+      },
+      "reason": "Αποσαφήνιση της αρχής της απόλυτης υπακοής και του αναχρονισμού.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 88–89)"
+    },
+    {
+      "id": "ANT-P4-011",
+      "fields": {
+        "options": {
+          "before": [
+            "Αποκλειστικά διαφωνεί",
+            "Αποκλειστικά κυβερνά",
+            "Μπορεί να κυβερνά σωστά και να υπακούει όταν κυβερνάται",
+            "Αποκλειστικά μένει ουδέτερος"
+          ],
+          "after": [
+            "Να διαφωνεί πάντοτε με τους άρχοντες",
+            "Να κυβερνά χωρίς να υπακούει σε κανέναν",
+            "Να κυβερνά ορθά και να υπακούει στους άρχοντες όταν κυβερνάται",
+            "Να παραμένει ουδέτερος απέναντι σε όλα"
+          ]
+        }
+      },
+      "reason": "Συντακτικά παράλληλη και σαφής απόδοση.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 88–89)"
+    },
+    {
+      "id": "ANT-P4-012",
+      "fields": {
+        "explanation": {
+          "before": "Η αναρχία παρουσιάζεται ως αιτία διάλυσης πόλης, οίκου και στρατού.",
+          "after": "Η ἀναρχία στον λόγο του Κρέοντα δηλώνει την απειθαρχία στην εξουσία, όχι μια σύγχρονη πολιτική ιδεολογία. Αντιπαραβάλλεται προς την πειθαρχία."
+        }
+      },
+      "reason": "Ιστορική συμφραστική σημασία της αναρχίας.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 88–91)"
+    },
+    {
+      "id": "ANT-P4-014",
+      "fields": {
+        "explanation": {
+          "before": "Η φράση εἰ μὴ τῷ χρόνῳ κεκλέμμεθα μετριάζει την επιδοκιμασία λόγω της ηλικίας των γερόντων.",
+          "after": "Η υπόθεση για την ηλικία αφορά την κρίση του ίδιου του Χορού. Η επιδοκιμασία είναι συγκρατημένη και αφήνει περιθώριο διαφωνίας."
+        },
+        "options": {
+          "before": [
+            "Με απόλυτη σιωπή",
+            "Με προφητεία του Τειρεσία",
+            "Με απροκάλυπτη έκκληση εξέγερσης",
+            "Δέχεται ότι ο Κρέων μιλά με φρόνηση, αλλά εκφράζει επιφύλαξη λόγω της προχωρημένης ηλικίας του"
+          ],
+          "after": [
+            "Με απόλυτη σιωπή",
+            "Με προφητεία του Τειρεσία",
+            "Με απροκάλυπτη έκκληση εξέγερσης",
+            "Επιδοκιμάζει επιφυλακτικά τον λόγο του Κρέοντα"
+          ]
+        }
+      },
+      "reason": "Επιφυλακτική επιδοκιμασία αντί απλουστευτικής ερμηνείας.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 90–91)"
+    },
+    {
+      "id": "ANT-P4-015",
+      "fields": {
+        "explanation": {
+          "before": "Η έμφαση στη σκέψη ανοίγει τον επιχειρηματολογικό αντίλογο.",
+          "after": "Με γνωμολογική διατύπωση ο Αίμων παρουσιάζει τη φρόνηση (φρένας) ως το σπουδαιότερο αγαθό που προσφέρουν οι θεοί στους ανθρώπους."
+        }
+      },
+      "reason": "Ορολογία ερμηνευτικού σχολιασμού.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 90–91)"
+    },
+    {
+      "id": "ANT-P4-020",
+      "fields": {
+        "explanation": {
+          "before": "Η εικόνα των ανθρώπων που αποδεικνύονται κενοί καταδικάζει την αλαζονεία και τη μονομέρεια.",
+          "after": "Ο Αίμων ελέγχει όσους θεωρούν ότι μόνο οι ίδιοι διαθέτουν ορθή κρίση, λόγο και ήθος."
+        },
+        "options": {
+          "before": [
+            "Αποδεικνύονται οι μόνοι σοφοί",
+            "Αποδεικνύονται ανώτεροι ακόμη και από τους θεούς",
+            "Αποδεικνύονται άριστοι άρχοντες",
+            "Αποδεικνύονται κενοί όταν εξεταστούν οι απόψεις τους"
+          ],
+          "after": [
+            "Αποδεικνύονται οι μόνοι σοφοί",
+            "Αποδεικνύονται ανώτεροι ακόμη και από τους θεούς",
+            "Αποδεικνύονται άριστοι άρχοντες",
+            "Όσοι αξιώνουν αποκλειστικά τη σωστή κρίση αποδεικνύονται κενοί όταν εξετάζονται"
+          ]
+        }
+      },
+      "reason": "Ακριβέστερο νόημα της κριτικής στην αποκλειστικότητα της ορθής κρίσης.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 92–93)"
+    },
+    {
+      "id": "ANT-P4-022",
+      "fields": {
+        "prompt": {
+          "before": "Τι κοινό έχουν οι εικόνες του δέντρου και του πλοίου;",
+          "after": "Ποιο κοινό νόημα έχουν οι εικόνες του δέντρου και του πλοίου;"
+        },
+        "options": {
+          "before": [
+            "Υμνούν τον πόλεμο και τη νίκη",
+            "Η αδιαλλαξία και η έλλειψη μέτρου οδηγούν στην καταστροφή",
+            "Διδάσκουν ότι η γνώση ανήκει μόνο στους θεούς",
+            "Αποδεικνύουν ότι ο Κρέων δεν χρειάζεται συμβουλές"
+          ],
+          "after": [
+            "Η υπακοή είναι πάντοτε επιζήμια",
+            "Η αδιαλλαξία και η υπερβολή οδηγούν στην καταστροφή",
+            "Η φύση είναι αδιάφορη για τους ανθρώπους",
+            "Η πολιτική κρίση είναι αδύνατη"
+          ]
+        },
+        "explanation": {
+          "before": "Πρόκειται για δύο αναλογίες της ίδιας αρχής του μέτρου.",
+          "after": "Οι δύο εικόνες δείχνουν ότι η έλλειψη ευκαμψίας οδηγεί στην καταστροφή και προοικονομούν την κατάληξη του αδιάλλακτου Κρέοντα."
+        }
+      },
+      "reason": "Παράλληλη σύνταξη και σαφές κοινό νόημα των δύο εικόνων.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 92–93)"
+    },
+    {
+      "id": "ANT-P4-024",
+      "fields": {
+        "options": {
+          "before": [
+            "ανύπαρκτη",
+            "οριστική",
+            "κρυφή",
+            "προσωρινή"
+          ],
+          "after": [
+            "ανύπαρκτη",
+            "τελεσίδικη, οριστική",
+            "κρυφή",
+            "προσωρινή"
+          ]
+        }
+      },
+      "reason": "Λεξιλογική διασάφηση.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 86–87)"
+    },
+    {
+      "id": "ANT-P4-027",
+      "fields": {
+        "explanation": {
+          "before": "Η κατάληξη -σομαι στο ἐφέψομαι δηλώνει μέλλοντα μέσης φωνής α΄ ενικού· ο Αίμων διαβεβαιώνει τον πατέρα του ότι θα τον ακολουθεί.",
+          "after": "Το ἐφέψομαι είναι α΄ ενικό οριστικής μέλλοντα μέσης φωνής. Μέσω του αἷς αναφέρεται στις ορθές συμβουλές του πατέρα, τις οποίες ο Αίμων δηλώνει ότι θα ακολουθήσει."
+        }
+      },
+      "reason": "Σύνδεση του ρήματος με το σωστό αναφορικό στοιχείο.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 86–87)"
+    },
+    {
+      "id": "ANT-P4-029",
+      "fields": {
+        "explanation": {
+          "before": "Το ἑστάναι είναι ενεργητικό απαρέμφατο παρακειμένου του ἵστημι, με σημασία κατάστασης (στέκομαι).",
+          "after": "Το ἑστάναι είναι απαρέμφατο παρακειμένου ενεργητικής φωνής του ἵστημι, ισοδύναμο με τον τύπο ἑστηκέναι."
+        }
+      },
+      "reason": "Ακριβής μορφολογική αντιστοίχιση.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 86–87)"
+    },
+    {
+      "id": "ANT-P4-032",
+      "fields": {
+        "explanation": {
+          "before": "Η φράση σημαίνει ότι κάποιος επαινείται από κάποιον άλλο.",
+          "after": "Η φράση τυχεῖν ἐπαίνου σημαίνει να επαινεθεί κανείς, να τύχει επιδοκιμασίας."
+        },
+        "options": {
+          "before": [
+            "φόβου",
+            "Επιδοκιμασίας",
+            "ποινής",
+            "χρέους"
+          ],
+          "after": [
+            "φόβου",
+            "επιδοκιμασίας",
+            "ποινής",
+            "χρέους"
+          ]
+        }
+      },
+      "reason": "Ομοιομορφία και συμφραστική απόδοση.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 88–89)"
+    },
+    {
+      "id": "ANT-P4-035",
+      "fields": {
+        "explanation": {
+          "before": "Το ὄλλυσιν είναι αθέματου ενεργητικού ενεστώτα του ὄλλυμι (γ΄ ενικό)· η αναρχία καταστρέφει τις πόλεις.",
+          "after": "Το ὄλλυσιν είναι γ΄ ενικό οριστικής ενεστώτα ενεργητικής φωνής του ὄλλυμι. Ανήκει στα αθέματα ρήματα."
+        }
+      },
+      "reason": "Δόκιμη διατύπωση γραμματικής αναγνώρισης.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 88–89)"
+    },
+    {
+      "id": "ANT-P4-036",
+      "fields": {
+        "explanation": {
+          "before": "Η χρονική αναφορά αφορά τα γηρατειά των γερόντων· η μεταφορική χρήση του κλέπτομαι υποδηλώνει απώλεια της διαύγειας.",
+          "after": "Ο Χορός διατυπώνει επιφύλαξη για τη δική του κρίση λόγω της ηλικίας του."
+        },
+        "options": {
+          "before": [
+            "Αν δεν έχουμε εξαπατήσει τον Κρέοντα στο παρελθόν",
+            "Αν δεν έχουμε χάσει την κρίση μας λόγω της ηλικίας",
+            "Αν δεν έχουμε σπαταλήσει τον χρόνο της συνέλευσης",
+            "Αν δεν έχουμε κλέψει την εξουσία στη νεότητά μας"
+          ],
+          "after": [
+            "Αν δεν έχουμε εξαπατήσει τον Κρέοντα στο παρελθόν",
+            "Αν δεν μας έχει στερήσει τα λογικά μας η ηλικία",
+            "Αν δεν έχουμε σπαταλήσει τον χρόνο της συνέλευσης",
+            "Αν δεν έχουμε κλέψει την εξουσία στη νεότητά μας"
+          ]
+        }
+      },
+      "reason": "Συμφραστική απόδοση της μεταφοράς.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 90–91)"
+    },
+    {
+      "id": "ANT-P4-044",
+      "fields": {
+        "options": {
+          "before": [
+            "Γιατί μόνο η μία πλευρά έχει εκφραστεί σωστά",
+            "Γιατί όσα ειπώθηκαν έχουν απορριφθεί και από τους δύο",
+            "Γιατί και οι δύο έχουν μιλήσει σωστά",
+            "Γιατί ο Κρέων μίλησε σωστά δύο φορές"
+          ],
+          "after": [
+            "Γιατί μόνο η μία πλευρά έχει εκφραστεί σωστά",
+            "Γιατί όσα ειπώθηκαν έχουν απορριφθεί και από τους δύο",
+            "Γιατί από τις δύο πλευρές ειπώθηκαν σωστά πράγματα",
+            "Γιατί ο Κρέων μίλησε σωστά δύο φορές"
+          ]
+        }
+      },
+      "reason": "Απόδοση του απρόσωπου παθητικού τύπου.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10a.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_10b.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_10.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 94–95)"
+    },
+    {
+      "id": "ANT-P5-002",
+      "fields": {
+        "prompt": {
+          "before": "Ποια συγγένεια έχει με τον Κρέοντα ο νεκρός που προαναγγέλλει ο μάντης;",
+          "after": "Ποια συγγενική σχέση έχει με τον Κρέοντα ο νεκρός που προαναγγέλλει ο μάντης;"
+        },
+        "explanation": {
+          "before": "Η προφητεία αφορά ανταπόδοση μέσα στον οίκο του.",
+          "after": "Ο Τειρεσίας αναφέρεται σε απόγονο του Κρέοντα (τῶν σῶν ἐκ σπλάγχνων), προαναγγέλλοντας τον θάνατο του Αίμονα."
+        },
+        "options": {
+          "before": [
+            "Είναι μέλος του Χορού",
+            "Ανήκει στην ίδια του την οικογένεια",
+            "Είναι ο ήδη νεκρός Λάιος",
+            "Είναι άγνωστος Αργείος"
+          ],
+          "after": [
+            "Είναι μέλος του Χορού",
+            "Είναι ένα από τα παιδιά του",
+            "Είναι ο ήδη νεκρός Λάιος",
+            "Είναι άγνωστος Αργείος"
+          ]
+        }
+      },
+      "reason": "Ακριβής προσδιορισμός του στενού συγγενικού δεσμού.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_16.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_16.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 120–121)"
+    },
+    {
+      "id": "ANT-P5-005",
+      "fields": {
+        "prompt": {
+          "before": "Ποιο όριο εξουσίας θέτει ο μάντης;",
+          "after": "Ποιο όριο θέτει ο μάντης στην εξουσία του Κρέοντα;"
+        },
+        "explanation": {
+          "before": "Υπογραμμίζεται η παραβίαση της θεϊκής τάξης.",
+          "after": "Ο Κρέων παραβιάζει τα όρια μεταξύ του κόσμου των ζωντανών και των νεκρών, επεμβαίνοντας στη δικαιοδοσία των θεών του Κάτω Κόσμου. Ούτε οι θεοί του επάνω κόσμου έχουν αυτή την εξουσία."
+        }
+      },
+      "reason": "Προσδιορισμός των ορίων της ανθρώπινης και της θεϊκής δικαιοδοσίας.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_16.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_16.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 120–121)"
+    },
+    {
+      "id": "ANT-P5-006",
+      "fields": {
+        "explanation": {
+          "before": "Οι Ερινύες εμφανίζονται ως δυνάμεις τιμωρίας.",
+          "after": "Οι Ερινύες, που υπηρετούν τη Δίκη, θα τιμωρήσουν τον Κρέοντα με συμφορές αντίστοιχες προς εκείνες που προκάλεσε."
+        }
+      },
+      "reason": "Συσχέτιση των Ερινύων με τη θεϊκή Δίκη.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_16.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_16.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 120–121)"
+    },
+    {
+      "id": "ANT-P5-009",
+      "fields": {
+        "explanation": {
+          "before": "Οι συνέπειες υπερβαίνουν τα όρια του παλατιού.",
+          "after": "Η αταφία των νεκρών του στρατού που εκστράτευσε από το Άργος προκαλεί μίανση και σε άλλες πόλεις, κατά την προφητεία του Τειρεσία."
+        }
+      },
+      "reason": "Αποσαφήνιση της μίανσης των άλλων πόλεων.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_16.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_16.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 120–121)"
+    },
+    {
+      "id": "ANT-P5-010",
+      "fields": {
+        "prompt": {
+          "before": "Με ποια μορφή παρομοιάζει ο Τειρεσίας τον εαυτό του;",
+          "after": "Με τι παρομοιάζει ο Τειρεσίας τον εαυτό του;"
+        },
+        "explanation": {
+          "before": "Τα βέλη αποδίδουν τη δύναμη των προφητικών λόγων.",
+          "after": "Ο μάντης παρουσιάζει τον εαυτό του ως τοξότη: τα βέλη είναι μεταφορικά τα προφητικά λόγια του που πλήττουν τον Κρέοντα."
+        }
+      },
+      "reason": "Ορθή διατύπωση της ποιητικής εικόνας.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_16.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_16.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 120–121)"
+    },
+    {
+      "id": "ANT-P5-012",
+      "fields": {
+        "options": {
+          "before": [
+            "Ηρεμότερος λόγος και καλύτερη κρίση",
+            "Μεγαλύτερη οργή κατά των γερόντων",
+            "Άμεση νέα καταδίκη",
+            "Αποχή από κάθε συμβουλή"
+          ],
+          "after": [
+            "Να μιλά με μεγαλύτερη ηρεμία και να κρίνει συνετότερα",
+            "Να επιβάλει αυστηρότερες ποινές",
+            "Να αρνηθεί κάθε συμβουλή",
+            "Να απομακρυνθεί από τη Θήβα"
+          ]
+        }
+      },
+      "reason": "Συντακτικά ομοιόμορφες επιλογές.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_16.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_16.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 120–121)"
+    },
+    {
+      "id": "ANT-P5-013",
+      "fields": {
+        "explanation": {
+          "before": "Η προειδοποίηση προκαλεί κρίσιμο σημείο καμπής στη δράση.",
+          "after": "Η προφητεία προοικονομεί τις συμφορές και προετοιμάζει τη μεταστροφή του Κρέοντα."
+        }
+      },
+      "reason": "Χρήση της δραματικής ορολογίας.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_16.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_16.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 120–121)"
+    },
+    {
+      "id": "ANT-P5-014",
+      "fields": {
+        "options": {
+          "before": [
+            "κάθισε",
+            "Να ξέρεις καλά",
+            "λησμόνησε",
+            "αναχώρησε"
+          ],
+          "after": [
+            "κάθισε",
+            "να ξέρεις καλά",
+            "λησμόνησε",
+            "αναχώρησε"
+          ]
+        }
+      },
+      "reason": "Ομοιόμορφη κεφαλαιογράφηση των λεξιλογικών επιλογών.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_16.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_16.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 120–121)"
+    },
+    {
+      "id": "ANT-P5-016",
+      "fields": {
+        "explanation": {
+          "before": "Η μετοχή τελῶν με το μή και την ποιητική εικόνα των κύκλων του ήλιου εκφράζει τη συντομία του χρόνου μέχρι την εκπλήρωση της προφητείας.",
+          "after": "Η μετοχή τελῶν είναι κατηγορηματική με εξάρτηση από το κάτισθι. Η χρονική απόδοση δείχνει ότι η ανταπόδοση θα έρθει σύντομα."
+        }
+      },
+      "reason": "Σύνδεση της απόδοσης με την κατηγορηματική μετοχή.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_16.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_16.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 120–121)"
+    },
+    {
+      "id": "ANT-P5-018",
+      "fields": {
+        "explanation": {
+          "before": "Ο Τειρεσίας προφητεύει την ανταπόδοση ενός θανάτου με άλλον θάνατο.",
+          "after": "Η προφητεία προαναγγέλλει τον θάνατο του γιου του Κρέοντα ως ανταπόδοση για όσα έπραξε σε βάρος της Αντιγόνης και του Πολυνείκη."
+        }
+      },
+      "reason": "Ερμηνεία της ανταπόδοσης εντός της δραματικής δράσης.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_16.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_16.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 120–121)"
+    },
+    {
+      "id": "ANT-P5-019",
+      "fields": {
+        "explanation": {
+          "before": "Το ἀντιδούς (από το ἀντιδίδωμι) συνδέεται με το ἔσῃ και δηλώνει την ολοκληρωμένη ανταπόδοση.",
+          "after": "Το ἀντιδούς είναι μετοχή β΄ αορίστου ενεργητικής φωνής του ἀντιδίδωμι. Με το ἔσῃ σχηματίζει την περίφραση που αποδίδεται «θα έχεις δώσει ως αντάλλαγμα»."
+        }
+      },
+      "reason": "Αποσαφήνιση του περιφραστικού σχηματισμού.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_16.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_16.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 120–121)"
+    },
+    {
+      "id": "ANT-P5-020",
+      "fields": {
+        "explanation": {
+          "before": "Το επίθετο ἀκτέριστος δηλώνει ότι ο νεκρός δεν έχει λάβει τα νεκρικά δώρα που συνδέονται με την ταφή (σ. 121).",
+          "after": "Το ἀκτέριστος σημαίνει χωρίς κτερίσματα, δηλαδή χωρίς νεκρικά δώρα. Στο χωρίο εντάσσεται στην ευρύτερη στέρηση των ταφικών τιμών του Πολυνείκη."
+        }
+      },
+      "reason": "Διάκριση κτερισμάτων και ευρύτερων ταφικών τιμών.",
+      "source_section": "https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb1_16.html ; https://ebooks.edu.gr/ebooks/v/html/8547/2746/Antigoni-Perikleous-Epitafios_B-Lykeiou_html-empl/indexb2_16.html",
+      "existing_citation": "(Δρακόπουλος κ.ά. χ.χ.: 120–121)"
+    }
+  ]
+}
