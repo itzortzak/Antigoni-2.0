@@ -11,6 +11,10 @@ with sync_playwright() as p:
     page.on('pageerror',lambda e: errors.append(str(e)))
     page.goto(html)
     page.locator('.mode-card').first.wait_for(timeout=15000)
+    page.keyboard.press('Tab')
+    assert page.evaluate('document.activeElement.matches("a.skip")'), 'first Tab must reach skip link'
+    page.keyboard.press('Enter')
+    assert page.evaluate('document.activeElement.id === "main"'), 'skip link must focus main'
     page.screenshot(path=str(screens/'home-desktop.png'),full_page=True)
     def setup(mode,length):
         page.locator(f'[data-mode="{mode}"]').click()
